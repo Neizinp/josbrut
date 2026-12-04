@@ -69,6 +69,7 @@ function parseRssFeed(xmlText, source, previousArticles) {
     const published = dateText ? new Date(dateText) : null;
     if (!title || !url || !/^https?:\/\//i.test(url) || !published || Number.isNaN(published.getTime())) continue;
     if (published.getTime() > Date.now()) continue;
+    if (/^annons$/i.test(childText("kicker")) || /\/sponsrad\//i.test(url)) continue;
 
     const oldArticle = previousByUrl.get(articleUrlKey(url));
     const rawDescription = childText("description", "summary", "encoded", "content");

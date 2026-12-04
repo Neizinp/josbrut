@@ -54,6 +54,9 @@ def parse_items(root, source):
         link = item_value(entry, "link", "link")
         if not title or not link or not link.startswith(("https://", "http://")):
             continue
+        kicker = text_content(entry.find("{https://labradorcms.com/rss}kicker"))
+        if kicker.lower() == "annons" or "/sponsrad/" in link:
+            continue
 
         description = item_value(entry, "description") or item_value(entry, "summary", "summary")
         description = re.sub(r"<[^>]*>", " ", unescape(description))

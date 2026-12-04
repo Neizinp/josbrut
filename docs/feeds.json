@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:05:01.089607+00:00",
+  "updatedAt": "2026-12-04T13:22:11.894065+00:00",
   "sources": [
     {
       "id": "di",
@@ -12,6 +12,12 @@
       "name": "Feber",
       "home": "https://feber.se",
       "feedUrl": "https://feber.se/rss/"
+    },
+    {
+      "id": "nyteknik",
+      "name": "Ny Teknik",
+      "home": "https://www.nyteknik.se",
+      "feedUrl": "https://www.nyteknik.se/?lab_viewport=rss"
     },
     {
       "id": "omni",
@@ -46,36 +52,772 @@
   ],
   "articles": [
     {
-      "title": "Valet Direkt: Allt du behöver veta om valet 2026",
-      "url": "https://www.sydsvenskan.se/sverige/valet-direkt-allt-du-behover-veta-om-valet-2026/",
-      "published": "Fri, 04 Dec 2026 10:03:59 GMT",
-      "description": "Följ det senaste här:",
+      "title": "Myhlback med personbästa i Trondheim: ”Jättekul”",
+      "url": "https://omni.se/myhlback-med-personbasta-i-trondheim-jattekul/a/Xo8pJn",
+      "published": "Fri, 04 Dec 2026 13:13:20 GMT",
+      "description": "Den svenska längdåkaren Alvar Myhlback imponerade i Trondheim under fredagen och slog till med personbästa på 10 kilometer klassiskt. 20-åringen slutade sjua och blev därmed bästa svensk.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "Chefsscouten får lämna MFF: ”Dags att göra något nytt”",
+      "url": "https://www.sydsvenskan.se/sport/chefsscouten-far-lamna-mff-dags-att-gora-nagot-nytt/",
+      "published": "Fri, 04 Dec 2026 13:12:52 GMT",
+      "description": "Chefsscouten Jeffrey Aubynn lämnar sitt uppdrag i Malmö FF. ”Man kommer till stadier i livet då det är dags att göra något nytt”, säger Jeffrey Aubynn.",
       "sourceId": "sydsvenskan",
       "sourceName": "Sydsvenskan"
     },
     {
-      "title": "Utrikesminister Busch: Sverige ska räta på ryggen",
-      "url": "https://www.sydsvenskan.se/sverige/ebba-busch-blir-ny-utrikesminister/",
-      "published": "Fri, 04 Dec 2026 10:01:52 GMT",
-      "description": "Sveriges nya utrikesminister Ebba Busch (KD) tycker att Sverige ska räta på ryggen. – Vi svingar långt över vår viktklass var vi än är, säger hon.",
+      "title": "”Jensen Huang för viktig för att offras – trots lögnerna”",
+      "url": "https://www.nyteknik.se/kroenikor/jensen-huang-foer-viktig-foer-att-offras-trots-loegnerna/4520006",
+      "published": "Fri, 04 Dec 2026 14:11:50 +0100",
+      "description": "Kalle Wiklund: Förhören i USA:s senat med Jensen Huang avslöjar häpnadsväckande detaljer om Nvidias förehavanden i Kina. Men vad spelar det för roll när man har en av världens mäktigaste män på sin sida.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "Skulpturen invigd på nytt",
+      "url": "https://www.sydsvenskan.se/lund/skulpturen-invigd-pa-nytt/",
+      "published": "Fri, 04 Dec 2026 13:11:34 GMT",
+      "description": "Det rådde julefrid och ”Rymdfält av fred” på Stortorget när Chillidaskulpturen återinvigdes under fredagen.",
       "sourceId": "sydsvenskan",
       "sourceName": "Sydsvenskan"
     },
     {
-      "title": "Malmöpolitikern blir ny kulturminister: ”En smal känsla av panik”",
+      "title": "Spelmedier har åsikter om Dawn of War IV",
+      "url": "https://feber.se/spel/spelmedier-har-asikter-om-dawn-of-war-iv/500435/?utm_source=rss&utm_medium=feed",
+      "published": "Fri, 04 Dec 2026 13:10:00 GMT",
+      "description": "Warhammer 40,000 då I går släpptes Warhammer 40,000: Dawn of War IV och om man ska lita på recensionerna verkar det vara en lyckad comeback. Spelet har nämligen just nu snittbetyget 84 på Metacritic, vilket ju inte är fy skam. I spelet återvänder du till planeten Kronus. Där finn",
+      "sourceId": "feber",
+      "sourceName": "Feber"
+    },
+    {
+      "title": "Stockholmsbörsen vänder upp – dagens vinnare och förlorare",
+      "url": "https://www.di.se/live/stockholmsborsen-vander-upp-dagens-vinnare-och-forlorare-U6Zd9/",
+      "published": "Fri, 04 Dec 2026 13:08:17 GMT",
+      "description": "Efter att ha inlett handelsdagen på rött territorium har Stockholmsbörsen vänt upp vid lunchtid med både breda OMXSPI-index och storbolagsindex OMXS30 över noll. Nya börsrekord hägrar.",
+      "sourceId": "di",
+      "sourceName": "Dagens industri"
+    },
+    {
+      "title": "Man i 40-årsåldern gripen för att ha våldtagit flicka i Malmö",
+      "url": "https://www.sydsvenskan.se/malmo/man-i-40-arsaldern-gripen-for-att-ha-valdtagit-flicka-i-malmo/",
+      "published": "Fri, 04 Dec 2026 13:04:40 GMT",
+      "description": "Polisen slog till mot en lägenhet på Nydala under torsdagen och grep en man i 40-årsåldern. Han misstänks för grov våldtäkt mot en tonårsflicka. – Den stora åldersskillnaden gör att vi ser det som grovt, säger åklagare Nan Kinnander.",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "Kristersson: Folket vill se samarbete i politiken",
+      "url": "https://www.sydsvenskan.se/sverige/sa-blir-nya-regeringens-politik/",
+      "published": "Fri, 04 Dec 2026 13:03:04 GMT",
+      "description": "Statsminister Ulf Kristersson pekar på utmaningar för sin nya regering. – Den här mandatperioden kommer inte att bli som den förra, säger han.",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "Boost by FC Rosengård får 14 miljoner – ska hjälpa unga få jobb",
+      "url": "https://www.sydsvenskan.se/malmo/boost-by-fc-rosengard-far-14-miljoner-ska-hjalpa-unga-fa-jobb/",
+      "published": "Fri, 04 Dec 2026 13:02:11 GMT",
+      "description": "Den ideella föreningen Boost by FC Rosengård får 14,5 miljoner från Europeiska centralfonden för att hjälpa unga till studier eller arbete. – Vi lägger ner ganska mycket tid och energi på varje individ, men vi vet att det är en framgångsfaktor, säger FC Rosengårds klubbchef Johan",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "Uppgifter: Fem fartyg stoppade i Hormuzsundet",
+      "url": "https://www.di.se/live/uppgifter-fem-fartyg-stoppade-i-hormuzsundet/",
+      "published": "Fri, 04 Dec 2026 13:01:15 GMT",
+      "description": "Tre tankfartyg som försökte passera Hormuzsundet har kört på minor, vilket utlöste bränder och explosioner.",
+      "sourceId": "di",
+      "sourceName": "Dagens industri"
+    },
+    {
+      "title": "Tidöpartierna är överens om budgeten",
+      "url": "https://www.sydsvenskan.se/sverige/tidopartierna-overens-om-budget/",
+      "published": "Fri, 04 Dec 2026 13:00:24 GMT",
+      "description": "De tidigare Tidöpartierna – SD, M, KD och L – har enats om en budgetöverenskommelse. – Vi hade velat gå ännu längre, säger SD:s ekonomisk-politiska talesperson Henrik Vinge.",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "Skaparen av Bob's Burgers har ny animerad serie på gång",
+      "url": "https://feber.se/film/skaparen-av-bobs-burgers-har-ny-animerad-serie-pa-gang/500425/?utm_source=rss&utm_medium=feed",
+      "published": "Fri, 04 Dec 2026 13:00:00 GMT",
+      "description": "Som handlar om muterade monsterkrabbor Deadline rapporterar att Hulu har beställt en första säsong av en än så länge namnlös animerad serie från Loren Bouchard, skaparen av Bob's Burgers , den animerade serien som går in på sin 17:e säsong nästa år. Bouchards nya serie kommer att",
+      "sourceId": "feber",
+      "sourceName": "Feber"
+    },
+    {
+      "title": "Politikerna är inte preppy – men elitmodet är tillbaka",
+      "url": "https://omni.se/politikerna-ar-inte-preppy-men-elitmodet-ar-tillbaka/a/Xo8zeo",
+      "published": "Fri, 04 Dec 2026 13:00:00 GMT",
+      "description": "Preppypolitikern i Washington DC må vara utdöd ändå är Ivy League-modet hetare än på länge. Det klassiska Washington-märket J. Press är inte längre ”republikanskt” och det tycks locka en bredare publik, skriver The Washington Post.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "Dadgostar kritiserar Buschs nya roll: ”Anmärkningsvärt”",
+      "url": "https://omni.se/dadgostar-kritiserar-buschs-nya-roll-anmarkningsvart/a/Qrmqwq",
+      "published": "Fri, 04 Dec 2026 12:57:23 GMT",
+      "description": "V-ledaren Nooshi Dadgostar tycker att det är ”djupt anmärkningsvärt” att Ebba Busch (KD) blir Sveriges nya utrikesminister, rapporterar Ekot.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "Vd avgår efter tv-skandal: ”Mycket arbete att göra”",
+      "url": "https://omni.se/vd-avgar-efter-tv-skandalen-mycket-arbete-att-gora/a/Brlq6l",
+      "published": "Fri, 04 Dec 2026 12:57:08 GMT",
+      "description": "Danska TV2:s vd Anne Engdal Stig Christensen lämnar tv-kanalen efter den massiva kritik som riktats mot realityserien ”Alle elsker Rasmus”. Programmet borde aldrig ha spelats in, konstaterar hon i ett pressmeddelande.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "AI-hotet mot bitcoin: Har mest att förlora",
+      "url": "https://www.sydsvenskan.se/ekonomi/ai-hotet-mot-bitcoin-har-mest-att-forlora/",
+      "published": "Fri, 04 Dec 2026 12:47:04 GMT",
+      "description": "Oro för vad AI kan göra med bitcoin har fått kryptovalutan att rasa. Det behövs en plan, menar kryptobranschen.",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "Paarup-Petersen (C) blir ny kulturminister: ”En smal känsla av panik”",
       "url": "https://www.sydsvenskan.se/sverige/malmopolitikern-blir-ny-kulturminister/",
-      "published": "Fri, 04 Dec 2026 10:00:22 GMT",
+      "published": "Fri, 04 Dec 2026 12:45:58 GMT",
       "description": "Malmöpolitikern Niels Paarup-Petersen (C) blir kulturminister i den borgerliga regeringen. Det meddelades i riksdagen på fredagen. – Det är en stora ära, det är den övergripande känslan. Och sen en smal känsla av panik, säger han till Sydsvenskan.",
       "sourceId": "sydsvenskan",
       "sourceName": "Sydsvenskan"
     },
     {
-      "title": "De blir ministrar i Kristerssons nya regering",
-      "url": "https://www.sydsvenskan.se/sverige/de-blir-ministrar-i-kristerssons-nya-regering/",
-      "published": "Fri, 04 Dec 2026 10:00:07 GMT",
-      "description": "KD-ledaren Ebba Busch blir utrikesminister i Ulf Kristerssons nya regering. Centerns Elisabeth Thand Ringqvist får posten som näringsminister och vice statsminister.",
+      "title": "Kronan på sned – fortsätter att försvagas",
+      "url": "https://www.di.se/live/kronan-pa-sned-fortsatter-att-forsvagas/",
+      "published": "Fri, 04 Dec 2026 12:44:13 GMT",
+      "description": "Den svenska kronan fortsätter att ta stryk efter fredagens inflationssiffra. Mot dollarn befinner sig den svenska valutan nu på den svagaste nivån sedan mars 2025. ”Allmänt så är det väldigt mycket dollarstyrka, sen har du även kopplingen till kapitalflödena”, säger Michel Gubel,",
+      "sourceId": "di",
+      "sourceName": "Dagens industri"
+    },
+    {
+      "title": "Tyst minut på säsongspremiär i Åre",
+      "url": "https://www.svt.se/nyheter/lokalt/jamtland/tyst-minut-pa-sasongspremiar-i-are",
+      "published": "Fri, 04 Dec 2026 13:42:42 +0100",
+      "description": "På fredagen öppnades de första liftarna i Åre för säsongen. Många i liftkön var exalterade över att komma igång med skidåkningen igen. Samtidigt minns många olyckan på förra årets premiärdag då en ung man dog.",
+      "sourceId": "svt",
+      "sourceName": "SVT Nyheter"
+    },
+    {
+      "title": "Kulturlivet om nya ministern: ”Kanske talar för oss”",
+      "url": "https://www.sydsvenskan.se/malmo/kulturlivet-om-nya-ministern-kanske-talar-for-oss/",
+      "published": "Fri, 04 Dec 2026 12:42:20 GMT",
+      "description": "Sverige har nästan tre månader efter valdagen fått en ny regering, och med det en ny kulturminister i Malmöpolitikern Niels Paarup-Petersen (C). Så här tycker tre skånska kulturprofiler om stadsrådet.",
       "sourceId": "sydsvenskan",
       "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "Ja, Niels. Du blev kulturminister. Inte illa marscherat. Nu är frågan bara: Vad får vi?",
+      "url": "https://www.sydsvenskan.se/kultur/ja-niels-du-blev-kulturminister-inte-illa-marscherat-nu-ar-fragan-bara-vad-far-vi/",
+      "published": "Fri, 04 Dec 2026 12:41:50 GMT",
+      "description": "Niels Paarup-Petersen, med förflutet i Malmö, tar över som kulturminister efter Parisa Liljestrand. Fredrik Gertten gissar på att Paarup-Petersen blir en minister som vill synas och höras. Men hur bra är det för kulturen?",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "Succé för skärmlösa Fitbit Air",
+      "url": "https://feber.se/mobil/succe-for-skarmlosa-fitbit-air/500448/?utm_source=rss&utm_medium=feed",
+      "published": "Fri, 04 Dec 2026 12:40:00 GMT",
+      "description": "Slår Whoop med 1,1 miljoner levererade armband Googles skärmlösa aktivitetsarmband Fitbit Air verkar ha blivit blivit en stor försäljningssuccé. Enligt statistik från Omdia levererades 1,1 miljoner exemplar under tredje kvartalet, vilket innebär att modellen säljer bättre än Whoo",
+      "sourceId": "feber",
+      "sourceName": "Feber"
+    },
+    {
+      "title": "Bitcoins största kritiker har bytt sida",
+      "url": "https://www.di.se/debatt/bitcoins-storsta-kritiker-har-bytt-sida/",
+      "published": "Fri, 04 Dec 2026 12:38:20 GMT",
+      "description": "Flera av finansvärldens tidigare bitcoinmotståndare använder i dag samma teknik som ligger bakom kryptovalutor. Men när aktier flyttas till blockkedjan måste investerarna få samma rättigheter som på den vanliga aktiemarknaden, skriver Ted Scheiman, Sverigechef för handelsplattfor",
+      "sourceId": "di",
+      "sourceName": "Dagens industri"
+    },
+    {
+      "title": "Krönikor: Ta en öl – och lägg till några nollor i budgeten",
+      "url": "https://omni.se/kronikor-ta-en-ol-och-lagg-till-nagra-nollor-i-budgeten/a/R19lgW",
+      "published": "Fri, 04 Dec 2026 12:36:31 GMT",
+      "description": "Danmarksfödda Niels Paarup-Petersen (C) är Sveriges nya kulturminister – och första dagen på jobbet har han redan blivit ett analysobjekt på de svenska kultursidorna.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "Trippelt norskt i Trondheim – Myhlback bäste svensk",
+      "url": "https://www.sydsvenskan.se/sport/poromaa-sjuk-missar-dagens-varldscup/",
+      "published": "Fri, 04 Dec 2026 12:32:41 GMT",
+      "description": "De norska skidherrarna är precis lika överlägsna i världscupspåren som de svenska damerna. I milloppet i Trondheim var det trippelt norskt på pallen. Martin Løwstrøm Nyenget vann igen när Alvar Myhlback blev bäste svensk på sjunde plats.",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "Så blev alla nöjda i Kristerssons nya regering",
+      "url": "https://www.sydsvenskan.se/sverige/de-blir-ministrar-i-kristerssons-nya-regering/",
+      "published": "Fri, 04 Dec 2026 12:31:36 GMT",
+      "description": "Statsminister Ulf Kristersson gör en rejäl ommöblering för att få alla nöjda i sin fyrpartiregering. Flera ministrar petas och andra får nya portföljer.",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "Prison Architect 2 släpps till våren",
+      "url": "https://feber.se/spel/prison-architect-2-slapps-till-varen/500408/?utm_source=rss&utm_medium=feed",
+      "published": "Fri, 04 Dec 2026 12:30:00 GMT",
+      "description": "Snart dags att bygga upp ett nytt fängelse Den här artikeln har något inbäddat i sig, troligen ett videoklipp. Se klippet. Efter att Prison Architect 2 försenades tidigare i år har Paradox Interactive nu meddelat att fängelsebyggarspelet kommer att släppas någon gång under våren ",
+      "sourceId": "feber",
+      "sourceName": "Feber"
+    },
+    {
+      "title": "Flera ministrar lämnar – Bohlin är inte en av dem",
+      "url": "https://omni.se/fyra-ministrar-lamnar-bohlin-ar-inte-en-av-dem/a/pMAbpE",
+      "published": "Fri, 04 Dec 2026 12:28:59 GMT",
+      "description": "Det har spekulerats kring att moderaten Carl-Oskar Bohlin skulle petas från den nya regeringen, men så blir det inte. I stället lämnar Bohlin rollen som minister för civilt försvar för att ta över som energiminister.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "Wall Street mot minusöppning efter oro för AI-bolagens intäkter",
+      "url": "https://omni.se/wall-street-mot-minusoppning-efter-oro-for-ai-bolagens-intakter/a/Lonq3R",
+      "published": "Fri, 04 Dec 2026 12:26:04 GMT",
+      "description": "Wall Street ser ut att öppna nedåt på fredagen efter ny oro för lönsamheten i AI-satsningarna. I förhandeln backar Nasdaq 100-terminerna 1,8 procent och S&P 500-terminerna 0,7 procent, enligt CNBC.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "Då börjar AIK Fotboll handlas på NGM",
+      "url": "https://www.di.se/live/da-borjar-aik-fotboll-handlas-pa-ngm/",
+      "published": "Fri, 04 Dec 2026 12:21:27 GMT",
+      "description": "AIK Fotboll har fått villkorat godkännande för notering på NGM Growth Market och första handelsdag är beräknad till den 21 december 2026.",
+      "sourceId": "di",
+      "sourceName": "Dagens industri"
+    },
+    {
+      "title": "Vd avgår efter dansk tv-skandal",
+      "url": "https://www.sydsvenskan.se/noje/vd-avgar-efter-dansk-tv-skandal/",
+      "published": "Fri, 04 Dec 2026 12:20:40 GMT",
+      "description": "Den danska tv-skandalen skördar ännu ett offer. Nu avgår Anne Engdal Stig Christensen från posten som vd för TV2.",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "Rättegången om miljardarvet avslutad – ingen förlikning",
+      "url": "https://omni.se/rattegangen-om-miljardarvet-avslutad-ingen-forlikning-i-sikte/a/4E103V",
+      "published": "Fri, 04 Dec 2026 12:19:55 GMT",
+      "description": "I veckan har det hållits slutpläderingar i det uppmärksammade tvistemålet om vad som ska ske med arvet efter greve Hans-Gabriel Trolle-Wachtmeister, skriver Kristianstadsbladet.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "Ministern vill skapa nya jobb: ”Min förbannade plikt”",
+      "url": "https://omni.se/ministern-vill-skapa-nya-jobb-min-forbannade-plikt/a/Lonq6p",
+      "published": "Fri, 04 Dec 2026 12:19:52 GMT",
+      "description": "Magnus Demervall (C) lämnade jobbet som vd för organisationen Företagarna för att bli ny arbetsmarknadsminister eftersom han fick chansen att påverka arbetsmarknaden och skapa fler jobb, säger han till DI.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "EU kör över Space X – trots hot om ”förödande” motdrag",
+      "url": "https://www.di.se/nyheter/eu-kor-over-space-x-trots-hot-om-forodande-motdrag/",
+      "published": "Fri, 04 Dec 2026 12:19:26 GMT",
+      "description": "Såväl medlemsländerna som EU-parlamentet backar upp planen om att kraftigt begränsa utomeuropeiska aktörer när kakan för mobila satellittjänster delas upp. Det sker trots skarp kritik från Elon Musks Space X – och varningar om ”förödande” motåtgärder från USA.",
+      "sourceId": "di",
+      "sourceName": "Dagens industri"
+    },
+    {
+      "title": "Förhandlingar om fyratusen hyror i Malmö har kraschat",
+      "url": "https://www.sydsvenskan.se/malmo/forhandlingar-om-4-000-hyror-i-malmo-har-kraschat/",
+      "published": "Fri, 04 Dec 2026 12:19:08 GMT",
+      "description": "Trianon kräver högre hyror och har lämnat förhandlingsbordet. Om parterna inte enas kan det bli upp till hyresgästerna att avgöra om de vill betala. – Det upplevs som hotfullt och som hyresgäst vågar man inte säga nej, säger Joel Nordström, vice ordförande i södra Skånes Hyresgäs",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "Veckoagendan: Här är de viktigaste händelserna",
+      "url": "https://www.di.se/ditv/nyheter/veckoagendan-har-ar-de-viktigaste-handelserna/",
+      "published": "Fri, 04 Dec 2026 12:18:36 GMT",
+      "description": "",
+      "sourceId": "di",
+      "sourceName": "Dagens industri"
+    },
+    {
+      "title": "Knark, falskleg och plankare i nya regeringen",
+      "url": "https://www.sydsvenskan.se/sverige/knark-falskleg-och-plankare-i-nya-regeringen/",
+      "published": "Fri, 04 Dec 2026 12:17:17 GMT",
+      "description": "Flera nya ansikten tar plats i Ulf Kristerssons regering. På frågan vilka skelett de har i garderoben blir svaren cannabis, fortkörning och falskleg i Alperna.",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "Brand i flerfamiljshus i Eskilstuna – ”Lågor genom taket”",
+      "url": "https://www.svt.se/nyheter/lokalt/sormland/larm-om-lagenhetsbrand-i-eskilstuna",
+      "published": "Fri, 04 Dec 2026 13:14:21 +0100",
+      "description": "Räddningstjänsten har skickat flera resurser till Nyfors i Eskilstuna efter larm om en lägenhetsbrand. – Det rör sig om en vindsbrand, säger räddningsledaren Tobias Wingemark.",
+      "sourceId": "svt",
+      "sourceName": "SVT Nyheter"
+    },
+    {
+      "title": "Ukraina: Ryskt sabotagenätverk avslöjat",
+      "url": "https://www.di.se/live/ukraina-ryskt-sabotagenatverk-avslojat/",
+      "published": "Fri, 04 Dec 2026 12:12:37 GMT",
+      "description": "Ukraina har med hjälp av Polen avslöjat ett nätverk av agenter som planerat att genomföra attacker i EU och Ukraina på order från Moskva, uppger den ukrainska underrättelsetjänsten SBU.",
+      "sourceId": "di",
+      "sourceName": "Dagens industri"
+    },
+    {
+      "title": "Activision bildar ny studio för Halo",
+      "url": "https://feber.se/spel/activision-bildar-ny-studio-for-halo/500434/?utm_source=rss&utm_medium=feed",
+      "published": "Fri, 04 Dec 2026 12:10:00 GMT",
+      "description": "Methodical Games tar över Master Chief Microsoft och Activision har nu offentliggjort vilken studio som ska leda utvecklingen av nästa Halo-spel. Det blir Methodical Games, vilket är en nystartad Activision-studio som består av branschveteraner som har jobbat med bland annat Tita",
+      "sourceId": "feber",
+      "sourceName": "Feber"
+    },
+    {
+      "title": "Oro inför 23-timmarshandeln: ”Vilda västern-marknad”",
+      "url": "https://www.di.se/live/oro-infor-23-timmarshandeln-vilda-vastern-marknad/",
+      "published": "Fri, 04 Dec 2026 12:02:26 GMT",
+      "description": "Flera amerikanska börser inför sina tidigare aviserade utökade öppettider på söndag, den 6 december. Aktiehandel som pågår 23 timmar om dygnet bäddar för förändringar på finansmarknaderna, skriver Bloomberg News.",
+      "sourceId": "di",
+      "sourceName": "Dagens industri"
+    },
+    {
+      "title": "Utrikesminister Busch: Sverige ska räta på ryggen",
+      "url": "https://www.sydsvenskan.se/sverige/ebba-busch-blir-ny-utrikesminister/",
+      "published": "Fri, 04 Dec 2026 12:01:45 GMT",
+      "description": "Sveriges nya utrikesminister Ebba Busch (KD) tycker att Sverige ska räta på ryggen. – Vi svingar långt över vår viktklass var vi än är, säger hon.",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "Missa inte: SweClockers gästar Streamhjälpen i dag",
+      "url": "https://www.sweclockers.com/artikel/43509-missa-inte-sweclockers-gastar-streamhjalpen-i-dag",
+      "published": "Fri, 04 Dec 2026 13:00:20 +0100",
+      "description": "Klockan 15.30 kliver vi in i Streamhjälpen och samlar in pengar till Musikhjälpen.",
+      "sourceId": "sweclockers",
+      "sourceName": "SweClockers"
+    },
+    {
+      "title": "Google släpper verktyg för att skapa spel med AI",
+      "url": "https://feber.se/internet/google-slapper-verktyg-for-att-skapa-spel-med-ai/500422/?utm_source=rss&utm_medium=feed",
+      "published": "Fri, 04 Dec 2026 12:00:00 GMT",
+      "description": "Pillowfort kan göra spel i både 2D och 3D Google släpper nu AI-verktyget Pillowfort med vilket användare kan skapa spel med hjälp av AI utifrån sina idéer. Verktyget använder Googles AI-modell Gemini 4 för att göra spel i 2D eller 3D. Användaren drar igång sitt spelskapande genom",
+      "sourceId": "feber",
+      "sourceName": "Feber"
+    },
+    {
+      "title": "”Jag kommer att gråta ikväll”",
+      "url": "https://www.sydsvenskan.se/malmo/jag-kommer-att-grata-ikvall/",
+      "published": "Fri, 04 Dec 2026 12:00:00 GMT",
+      "description": "Under tre fullsatta kvällar samlas ”Love actually”-fantasterna på Malmö Live för att tillsammans uppleva Hugh Grants kultdans och få en dos av brittisk julnostalgi. – Jag kommer att gråta ikväll, det är en film som jag har sett så många gånger, säger besökaren Lena Bäckström.",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "Sågade Kristersson – nu är C-politikerna hans ministrar",
+      "url": "https://omni.se/sagade-kristersson-nu-ar-c-politikerna-hans-ministrar/a/4E1019",
+      "published": "Fri, 04 Dec 2026 11:58:55 GMT",
+      "description": "Flera av de C-ministrar som tar plats i Ulf Kristerssons nya regering har tidigare riktat skarp kritik både mot statsministern själv och mot att samarbeta med SD, skriver DN.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "Analytikerna: Clas Ohlson i stark position inför julhandeln",
+      "url": "https://www.di.se/live/analytikerna-clas-ohlson-i-stark-position-infor-julhandeln/",
+      "published": "Fri, 04 Dec 2026 11:51:30 GMT",
+      "description": "Urstark organisk tillväxt i november övertygar och stärker utsikterna för prylkedjan Clas Ohlsons försäljning i den viktiga julhandeln, resonerar analytiker som höjer sina rekommendationer för aktien efter gårdagens ljumna rapportreaktion.",
+      "sourceId": "di",
+      "sourceName": "Dagens industri"
+    },
+    {
+      "title": "Globala matpriser fortsätter ner",
+      "url": "https://omni.se/globala-matpriser-fortsatter-ner/a/JnJRVb",
+      "published": "Fri, 04 Dec 2026 11:50:39 GMT",
+      "description": "De globala priserna på livsmedelsråvaror sjönk med 1,3 procent i november. Det var andra månaden i rad med lägre priser, enligt FN:s livsmedels- och jordbruksorganisation FAO.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "Busch vill addera sin ”hjärtefråga” till utrikespolitiken",
+      "url": "https://www.di.se/nyheter/busch-vill-addera-sin-hjartefraga-till-utrikespolitiken/",
+      "published": "Fri, 04 Dec 2026 11:50:05 GMT",
+      "description": "Ebba Buschs nya uppdrag som utrikesminister kommer att innebära förändringar för partiet. Hon vill också lyfta in ett nytt perspektiv i den svenska utrikespolitiska linjen. ”Jag ser fram emot att addera min hjärtefråga”, säger hon.",
+      "sourceId": "di",
+      "sourceName": "Dagens industri"
+    },
+    {
+      "title": "Tidökritiker axlar klimatportföljen",
+      "url": "https://www.di.se/nyheter/tidokritiker-axlar-klimatportfoljen/",
+      "published": "Fri, 04 Dec 2026 11:49:35 GMT",
+      "description": "Sveriges nya klimat- och miljöminister Emma Ytterel (C) ska göra allt som står i hennes makt att minska utsläppen. Jobbet var samtidigt inte en belöning för att hon tidigt backade upp Kristersson-linjen under förhandlingarna. ”Verkligen inte”, bedyrar hon.",
+      "sourceId": "di",
+      "sourceName": "Dagens industri"
+    },
+    {
+      "title": "Visa att ni kan styra Sverige",
+      "url": "https://www.di.se/ledare/visa-att-ni-kan-styra-sverige/",
+      "published": "Fri, 04 Dec 2026 11:46:44 GMT",
+      "description": "Ulf Kristerssons regeringsförklaring avslöjar att de fyra koalitionspartierna är överens om det mesta. Svårigheten blir att förhandla med och respektera riksdagens partier.",
+      "sourceId": "di",
+      "sourceName": "Dagens industri"
+    },
+    {
+      "title": "”Tack för allt, Sickan – men nu räcker det faktiskt”",
+      "url": "https://omni.se/tack-for-allt-sickan-men-nu-racker-det-faktiskt/a/EbpK0a",
+      "published": "Fri, 04 Dec 2026 11:45:30 GMT",
+      "description": "Den tolfte filmen om Jönssonligan går inte hem hos recensenterna. Moviezines Anna Hedlin får en ”upphackad” känsla med stundtals hoppiga och röriga intriger. Det gör att den inte lever upp till hajpen på samma sätt som den förra filmen gjorde, anser hon.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "Ekis Ekman har skrivit guide till livet: ”Tjejjulklapp”",
+      "url": "https://omni.se/ekis-ekman-har-skrivit-guide-till-livet-tjejjulklapp/a/JnJRa7",
+      "published": "Fri, 04 Dec 2026 11:45:18 GMT",
+      "description": "Årets tjejjulklapp har landat. Det skriver Expressens Kristin Lundell i en recension av Kajsa Ekis Ekmans nya bok ”Livet: Den kompletta guiden”. Boken innehåller 249 råd, bland annat hur man bråkar bäst, blir rik och klär sig rätt.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "Bitter konstnärsskildring splittrar kritikerna",
+      "url": "https://omni.se/bitter-konstnarsskildring-splittrar-kritikerna/a/nLAba5",
+      "published": "Fri, 04 Dec 2026 11:45:05 GMT",
+      "description": "Steven Soderbergh går upp på vita duken igen. Men kreatören bakom ”Traffic” och ”Sex, lies, and videotape” når inte upp till sina gamla verkshöjder med ”The Christophers”, enligt tidningarnas recensenter.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "White Pearl tar order värd 21 miljoner",
+      "url": "https://www.di.se/nyheter/white-pearl-tar-order-vard-21-miljoner/",
+      "published": "Fri, 04 Dec 2026 11:41:11 GMT",
+      "description": "It-bolagskoncernen White Pearl har fått en order värd drygt 21 miljoner kronor från en befintlig kund. Det framgår av ett pressmeddelande.",
+      "sourceId": "di",
+      "sourceName": "Dagens industri"
+    },
+    {
+      "title": "Nick Cave till Malmö nästa år",
+      "url": "https://tjock.se/sinnet/nick-cave-till-malmo-nasta-ar/500439/?utm_source=rss&utm_medium=feed",
+      "published": "Fri, 04 Dec 2026 11:40:00 GMT",
+      "description": "Tar med sig Radioheads basist Nick Cave ger sig ut på en ny soloturné nästa år och i Sverige stannar han två kvällar i Malmö. Med sig har han Colin Greenwood, som till vardags spelar bas i Radiohead. Konserterna går av stapeln den 16 och 17 augusti på Malmö Live. Precis som på ti",
+      "sourceId": "tjock",
+      "sourceName": "Tjock"
+    },
+    {
+      "title": "Fejksamtal mellan Macron och Burnham sprids i Ryssland",
+      "url": "https://omni.se/fejksamtal-mellan-macron-och-burnham-sprids-i-ryssland/a/qOA7ML",
+      "published": "Fri, 04 Dec 2026 11:38:46 GMT",
+      "description": "Ett fabricerat samtal mellan Frankrikes president Emmanuel Macron och Storbritanniens Andy Burnham sprids i Ryssland, rapporterar AFP.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "Nya klimatministern: Inga illusioner om SD",
+      "url": "https://www.sydsvenskan.se/sverige/nya-klimatministern-inga-illusioner-om-sd/",
+      "published": "Fri, 04 Dec 2026 11:36:16 GMT",
+      "description": "EU-parlamentarikern Emma Ytterell (C) blir ny miljö- och klimatminister. Nu blir hon kollega med ministrar hon har kritiserat hårt de senaste fyra åren. – Ja, det är ju inte någon hemlighet att jag har varit en skarp kritiker till Tidös klimatpolitik, säger hon.",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "Svantesson lovar större fokus på tillväxt",
+      "url": "https://www.di.se/nyheter/svantesson-lovar-storre-fokus-pa-tillvaxt/",
+      "published": "Fri, 04 Dec 2026 11:33:57 GMT",
+      "description": "Finansminister Elisabeth Svantesson uppger att hon kommer att fokusera mer på tillväxt och konkurrenskraft de kommande åren. ”Det här blir en annan mandatperiod”, säger hon.",
+      "sourceId": "di",
+      "sourceName": "Dagens industri"
+    },
+    {
+      "title": "Civilingenjör är ny miljö- och klimatminister: ”Utsläppen ska minska”",
+      "url": "https://www.nyteknik.se/miljoe/civilingenjoer-aer-ny-miljoe-och-klimatminister-utslaeppen-ska-minska/4519944",
+      "published": "Fri, 04 Dec 2026 12:33:46 +0100",
+      "description": "EU-parlamentarikern Emma Ytterell (C) blir ny miljö- och klimatminister. Nu blir hon kollega med ministrar hon har kritiserat hårt de senaste fyra åren. – Ja, det är ju inte någon hemlighet att jag har varit en skarp kritiker till Tidös klimatpolitik, säger hon.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "Investors vd miljontankar aktier",
+      "url": "https://www.di.se/live/investors-vd-miljontankar-aktier-R2wQQ/",
+      "published": "Fri, 04 Dec 2026 11:32:22 GMT",
+      "description": "Investmentbolaget Investors vd Christian Cederholm har på fredagen köpt 3.0000 A-Aktier till ett värde om drygt 1,2 miljoner kronor.",
+      "sourceId": "di",
+      "sourceName": "Dagens industri"
+    },
+    {
+      "title": "M, KD, L och SD överens om att rösta igenom budgeten",
+      "url": "https://omni.se/m-kd-l-och-sd-overens-om-att-rosta-igenom-budgeten/a/Xo8p6B",
+      "published": "Fri, 04 Dec 2026 11:31:32 GMT",
+      "description": "De gamla Tidöpartierna M, KD, L och SD har kommit överens om att rösta igenom övergångsbudgeten, rapporterar Expressen. Några tillägg på totalt tre miljarder har gjorts, varav det största är två miljarder kronor i elstöd till hushållen.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "Nye energiministern: ”Förutsägbara och lägre elpriser” – oklart om havsvindkraft",
+      "url": "https://www.nyteknik.se/energi/nye-energiministern-foerutsaegbara-och-laegre-elpriser-oklart-om-havsvindkraft/4519899",
+      "published": "Fri, 04 Dec 2026 12:31:00 +0100",
+      "description": "Sveriges nye energiminister, Carl-Oskar Bohlin, vill skapa förutsägbara och lägre elpriser. Vägen dit är genom att stimulera planerbar och stabil elproduktion. Det säger han i en intervju med Ny Teknik.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "Oväntade ministerdraget lär provocera – avskyr vad C älskar",
+      "url": "https://www.sydsvenskan.se/sverige/ovantade-ministerdraget-lar-provocera-avskyr-vad-c-alskar/",
+      "published": "Fri, 04 Dec 2026 11:30:27 GMT",
+      "description": "Några stora skrällar bjöd inte Ulf Kristersson på när han på fredagen läste upp regeringsförklaringen och presenterade sina ministrar. Centerpartiet fick några smarriga poster – men kan inte ha jublat när energiministern presenterades.",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "Google Foto får inbyggt pusselspel",
+      "url": "https://feber.se/internet/google-foto-far-inbyggt-pusselspel/500420/?utm_source=rss&utm_medium=feed",
+      "published": "Fri, 04 Dec 2026 11:30:00 GMT",
+      "description": "Pussla ihop dina egna minnen på tid Google har nu lagt till ett spel direkt i Google Foto. Nya Photo Puzzle delar upp och blandar om en bild från dina sparade minnen, där målet är att dra bitarna rätt och återskapa originalbilden så snabbt som möjligt. För att spela spelet måste ",
+      "sourceId": "feber",
+      "sourceName": "Feber"
+    },
+    {
+      "title": "Ny svensk trippel – trots skandaltyskans jättelopp",
+      "url": "https://www.sydsvenskan.se/sport/svenska-dominansen-fortsatter-trippel-igen/",
+      "published": "Fri, 04 Dec 2026 11:27:33 GMT",
+      "description": "De svenska skiddamernas överlägsenhet i världscupen fortsätter. Men den skandalomsusade Victoria Carl var nära att bryta dominansen i Trondheim. Tyskan slutade fyra – efter Frida Karlsson, Linn Svahn och Ebba Andersson i milloppet.",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "Möt systrarna Olivia och Julia Elf, grundare av Elfcare",
+      "url": "https://www.di.se/ditv/weekend/mot-systrarna-olivia-och-julia-elf-grundare-av-elfcare/",
+      "published": "Fri, 04 Dec 2026 11:20:13 GMT",
+      "description": "Di Weekend har träffat tvillingsystrarna Elf från Dalarna som blev framstående techprofiler.",
+      "sourceId": "di",
+      "sourceName": "Dagens industri"
+    },
+    {
+      "title": "”Bortglömt skaldjur” på årets Nobeltallrik",
+      "url": "https://www.sydsvenskan.se/sverige/de-lagar-arets-nobelmat/",
+      "published": "Fri, 04 Dec 2026 11:19:39 GMT",
+      "description": "Arv och innovation är temat på årets Nobelfest. Michelinkocken Jacob Holmström och prisbelönta konditorn Frida Bäcke står för det som serveras. – Det är en urladdning. Man planerar den här middagen i flera månader, säger Jacob Holmström.",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "Svenskar gripna för mordplaner på Cypern",
+      "url": "https://www.svt.se/nyheter/utrikes/svenskar-gripna-for-mordplaner-pa-cypern",
+      "published": "Fri, 04 Dec 2026 12:17:29 +0100",
+      "description": "Två svenska medborgare greps på Cypern på torsdagskvällen. De är misstänkta för att ha planerat fyra mord, enligt TV4, som hänvisar till lokala medier. UD bekräftar för SVT att två svenska medborgare gripits.",
+      "sourceId": "svt",
+      "sourceName": "SVT Nyheter"
+    },
+    {
+      "title": "Svensk beredskap: ”Väldigt många kliv kvar att ta”",
+      "url": "https://www.di.se/ditv/nyheter/svensk-beredskap-valdigt-manga-kliv-kvar-att-ta/",
+      "published": "Fri, 04 Dec 2026 11:15:55 GMT",
+      "description": "Tobias Karlström, minister för civilförsvar om det svenska säkerhetsläget.",
+      "sourceId": "di",
+      "sourceName": "Dagens industri"
+    },
+    {
+      "title": "Thand Ringqvist: ”AI-frågan måste färga hela regeringens arbete”",
+      "url": "https://www.di.se/ditv/nyheter/thand-ringqvist-ai-fragan-maste-farga-hela-regeringens-arbete/",
+      "published": "Fri, 04 Dec 2026 11:10:16 GMT",
+      "description": "Elisabeth Thand Ringqvist, nyutsedd näringsminister och vice statsminister om nya rollen.",
+      "sourceId": "di",
+      "sourceName": "Dagens industri"
+    },
+    {
+      "title": "En trailer för finska krigsfilmen Lapplandskriget",
+      "url": "https://feber.se/film/en-trailer-for-finska-krigsfilmen-lapplandskriget/500433/?utm_source=rss&utm_medium=feed",
+      "published": "Fri, 04 Dec 2026 11:10:00 GMT",
+      "description": "Svensk biopremiär 8 januari Här har vi en trailer för den finska filmen Lapplandskriget som är regisserad av Aku Louhimies. Som man kanske kunde räkna ut utspelar sig filmen i ett kyligt Nordfinland 1944, där andra världskrigets slutskede tvingar människor till en del jobbiga val",
+      "sourceId": "feber",
+      "sourceName": "Feber"
+    },
+    {
+      "title": "Arbetskraftsinvandring: ”Förändringarna måste vårdas och kalibreras”",
+      "url": "https://www.di.se/ditv/nyheter/arbetskraftsinvandring-forandringarna-maste-vardas-och-kalibreras/",
+      "published": "Fri, 04 Dec 2026 11:09:16 GMT",
+      "description": "Benjamin Dousa, ny migrationsminister, om reformerna för arbetskraftsinvandringen.",
+      "sourceId": "di",
+      "sourceName": "Dagens industri"
+    },
+    {
+      "title": "Cypriotisk polis utreder om par kan kopplas till mordhärva",
+      "url": "https://omni.se/cypriotisk-polis-utreder-om-par-kan-kopplas-till-mordharva/a/2vdXEl",
+      "published": "Fri, 04 Dec 2026 11:08:55 GMT",
+      "description": "Cypriotisk polis utreder om det finns ett samband mellan de två svenskar som i går greps för förberedelse till fem mord på ön och med de svenskar som sedan i september sitter häktade för liknande mordplaner i landet. Det skriver den cypriotiska nättidningen Philenews.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "Analyser: ”Ville svimma av chock – så blev det inte”",
+      "url": "https://omni.se/analyser-ville-svimma-av-chock-sa-blev-det-inte/a/PvRel0",
+      "published": "Fri, 04 Dec 2026 11:06:03 GMT",
+      "description": "Strax efter att Ulf Kristersson (M) presenterat sina nya ministrar kommer reaktioner från Sveriges nyhetsredaktioner.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "Nya klimatministerns kalender ligger öppen på nätet",
+      "url": "https://omni.se/nya-klimatministerns-kalender-ligger-oppen-pa-natet/a/yzRKeA",
+      "published": "Fri, 04 Dec 2026 11:03:05 GMT",
+      "description": "Den nya klimatministern Emma Ytterells (C) privata Google-kalender ligger öppen för allmän beskådan på internet, rapporterar Dagens Nyheter.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "Uppdaterad Santa Fe får helt nytt utseende",
+      "url": "https://feber.se/bil/uppdaterad-santa-fe-far-helt-nytt-utseende/500417/?utm_source=rss&utm_medium=feed",
+      "published": "Fri, 04 Dec 2026 11:00:00 GMT",
+      "description": "Pixlarna försvinner Inför modellår 2028 har Hyundai kokat ihop en facelift av Santa Fe och att döma av teaserbilderna så kommer designen att förändras radikalt. Det gjorde den ju redan när nuvarande generation lanserades 2024 och då anammade pixeltemat, samt fick en väldigt lågt ",
+      "sourceId": "feber",
+      "sourceName": "Feber"
+    },
+    {
+      "title": "Lucka 4: Extraknäckande tomte i marknadsföringskris",
+      "url": "https://www.sweclockers.com/artikel/43456-lucka-4-extraknackande-tomte-i-marknadsforingskris",
+      "published": "Fri, 04 Dec 2026 12:00:00 +0100",
+      "description": "Tomten har startat städföretag och behöver din hjälp att komma på en bra slogan.",
+      "sourceId": "sweclockers",
+      "sourceName": "SweClockers"
+    },
+    {
+      "title": "Malmös hopp i Idol-finalen: ”Jag behöver absolut inte vinna”",
+      "url": "https://www.sydsvenskan.se/dygnet-runt/malmos-hopp-i-idol-finalen-jag-behover-absolut-inte-vinna/",
+      "published": "Fri, 04 Dec 2026 11:00:00 GMT",
+      "description": "På lördag kan den 22-åriga Malmöbon Saga Uvemark vinna ”Idol”. Efter en höst av hyllningar har hon nu gått hela vägen till final och ser en öppen dörr till en framtida artistkarriär. Vi har pratat med henne om Stockholmsflytt, hennes kända morfar och om ögonblicket när hon bestäm",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "Kinesiskt stöd för Huang efter tuffa förhöret",
+      "url": "https://omni.se/jensen-huang-far-stod-i-kina-efter-utfragningen/a/JnJRa4",
+      "published": "Fri, 04 Dec 2026 10:51:46 GMT",
+      "description": "Den tuffa utfrågningen av Nvidias vd Jensen Huang i den amerikanska kongressen på torsdagen har väckt sympati i Kina, rapporterar Reuters. Flera kinesiska bedömare anser att utfrågningen var politiskt motiverad.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "Hör kvinnan förneka bevisfilmen – med sin syn på abort",
+      "url": "https://www.svt.se/nyheter/lokalt/norrbotten/hor-kvinnan-forneka-bevisfilmen-med-sin-syn-pa-abort",
+      "published": "Fri, 04 Dec 2026 11:49:24 +0100",
+      "description": "När den mordmisstänkta kvinnan förhördes om filmen där hon säger ”Att vi är mördare, fattar du det?” upprepade hon sin tidigare förklaring: Att det inte handlade om hennes hyresvärds död. Men försvararna lyfte under rättegången att hon kan ha sagt något annat. – Hade jag vetat at",
+      "sourceId": "svt",
+      "sourceName": "SVT Nyheter"
+    },
+    {
+      "title": "Två svenskar gripna för mordplaner på Cypern",
+      "url": "https://www.sydsvenskan.se/sverige/tva-svenskar-gripna-for-mordplaner-pa-cypern/",
+      "published": "Fri, 04 Dec 2026 10:42:06 GMT",
+      "description": "Två svenskar har gripits på Cypern misstänkta för planer på att mörda flera personer, rapporterar TV4 Nyheterna med hänvisning till lokala medier.",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "”Svenska signalskyddet är redan kvantsäkert”",
+      "url": "https://omni.se/svenska-signalskyddet-ar-redan-kvantsakert/a/g3Wy91",
+      "published": "Fri, 04 Dec 2026 10:41:22 GMT",
+      "description": "Sveriges signalskyddssystem ”är redan kvantsäkert” och de senaste AI-fynden inom kryptografi bedöms inte utgöra något hot i dagsläget. Det skriver Försvarsmakten i ett pressmeddelande.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "Nya klimat- och miljöministern Emma Ytterell (C): ”Kommer bli tufft”",
+      "url": "https://www.svt.se/nyheter/inrikes/nya-miljoministern-emma-ytterell-c-kommer-bli-tufft",
+      "published": "Fri, 04 Dec 2026 11:40:38 +0100",
+      "description": "Nya klimat- och miljöministern Emma Ytterell (C) säger att hon räknar med att det kommer att vara svårt att driva klimatpolitik i den nya borgerliga minoritetsregeringen. Hon hoppas på stöd från oppositionen i miljöfrågorna. – Här finns det en chans för alla partier som vill ta a",
+      "sourceId": "svt",
+      "sourceName": "SVT Nyheter"
+    },
+    {
+      "title": "Nick Cave gör dubbla konserter på Malmö Live i sommar",
+      "url": "https://www.sydsvenskan.se/dygnet-runt/nick-cave-gor-dubbla-konserter-pa-malmo-live-i-sommar/",
+      "published": "Fri, 04 Dec 2026 10:39:39 GMT",
+      "description": "Världsstjärnan Nick Cave ger sig ut på soloturné 2027 – och gör två spelningar på Malmö Live i augusti tillsammans med Radioheadbasisten Colin Greenwood.",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "Nya regeringen har formellt tillträtt",
+      "url": "https://omni.se/just-nu-skifteskonselj-pa-slottet/a/bknaEq",
+      "published": "Fri, 04 Dec 2026 10:36:57 GMT",
+      "description": "Skifteskonseljen på slottet, där det formella regeringsskiftet äger rum, inleddes på fredagsförmiddagen.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "Hon blir idrottsminister – använde falskleg",
+      "url": "https://www.sydsvenskan.se/sverige/hon-blir-idrottsminister-anvande-falskleg/",
+      "published": "Fri, 04 Dec 2026 10:30:30 GMT",
+      "description": "Den tidigare KDU-ordföranden Nike Örbrink blir barn- och idrottsminister. – Pirrigt, nervöst och väldigt hedersamt, säger 29-åringen.",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "Husqvarna Group skrotar 1000 tjänster",
+      "url": "https://feber.se/samhalle/husqvarna-group-skrotar-1000-tjanster/500419/?utm_source=rss&utm_medium=feed",
+      "published": "Fri, 04 Dec 2026 10:30:00 GMT",
+      "description": "God Jul? Igår meddelade Husqvarna Group internt att 1000 tjänster skulle bort från bolaget. Det handlar om besparingar på tjänstemannasidan så det är folk på kontoret som kommer att få gå. Förhandlingar med facket har inletts. Under tredje kvartalet i år redovisades ett minusresu",
+      "sourceId": "feber",
+      "sourceName": "Feber"
+    },
+    {
+      "title": "Busch om gamla IDF-tröjan: ”Det kan väcka frågor”",
+      "url": "https://omni.se/busch-om-gamla-idf-trojan-det-kan-vacka-fragor/a/Lone7p",
+      "published": "Fri, 04 Dec 2026 10:28:02 GMT",
+      "description": "På semesterbilder från 2009 syns KD-ledaren Ebba Busch posera i en tröja från den israeliska armén, IDF. När hon nu tar över som utrikesminister kan bilderna väcka frågor, säger Busch till Aftonbladet. Hon säger samtidigt att hon svarat på frågor om bilden många gånger tidigare o",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "Två svenskar gripna för mordplaner på Cypern",
+      "url": "https://omni.se/tva-svenskar-gripna-for-mordplaner-pa-cypern/a/r8gGQ0",
+      "published": "Fri, 04 Dec 2026 10:27:13 GMT",
+      "description": "Två svenskar har gripits på Cypern misstänkta för att förberett mord på upp till fyra personer, skriver lokala medier, enligt TV4.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "Sverige får lite nya ministrar",
+      "url": "https://feber.se/samhalle/sverige-far-lite-nya-ministrar/500432/?utm_source=rss&utm_medium=feed",
+      "published": "Fri, 04 Dec 2026 10:20:00 GMT",
+      "description": "Här är Sveriges nya regering Idag presenterade Ulf Kristersson vilka som kommer att ta plats med honom som statsminister i den nya regeringen. Eftersom det handlar om en helt ny regeringskonstellation har vissa ministrar från den förra regeringen fallit bort, några nya tillkommit",
+      "sourceId": "feber",
+      "sourceName": "Feber"
+    },
+    {
+      "title": "Kallar upp Ryssland efter fejksamtal: ”Löjligt”",
+      "url": "https://www.sydsvenskan.se/varlden/kallar-upp-ryssland-efter-fejksamtal-lojligt/",
+      "published": "Fri, 04 Dec 2026 10:18:28 GMT",
+      "description": "En utskrift av ett fabricerat samtal om Ukraina mellan Frankrikes Emmanuel Macron och Storbritanniens Andy Burnham sprids flitigt i Ryssland. – Det är uppenbart förfalskat, frågan är varför, säger den brittiska Moskva-ambassadören Nigel Casey enligt nyhetsbyrån AFP.",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "”Let’s dance” pausas igen – oklart om framtiden",
+      "url": "https://www.sydsvenskan.se/noje/lets-dance-pausas-igen-oklart-om-framtiden/",
+      "published": "Fri, 04 Dec 2026 10:16:31 GMT",
+      "description": "”Let’s dance” sätts på paus under nästa år, uppger domaren Tony Irving för Expressen.",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
+    },
+    {
+      "title": "”Nödsituation” vid rysk kärnvapenanläggning – fem döda",
+      "url": "https://www.nyteknik.se/energi/noedsituation-vid-rysk-kaernvapenanlaeggning-fem-doeda/4519871",
+      "published": "Fri, 04 Dec 2026 11:07:00 +0100",
+      "description": "Brand utbröt under planerat underhåll vid Rysslands största atomforskningscenter.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "Ministrarnas gamla synder: Cannabis, falsk-leg, fortkörning och p-böter",
+      "url": "https://omni.se/ministrarnas-gamla-synder-cannabis-falsk-leg-och-fortkorning/a/Qrm34J",
+      "published": "Fri, 04 Dec 2026 10:06:40 GMT",
+      "description": "I traditionsenlig ordning får de nya ministrarna chans att gräva fram sina skelett i garderoben efter regeringsbildningen. Nike Örbrink (KD), Sveriges nya barn- och idrottsminister, bekänner för TV4 att hon hade falsk-leg när hon var på skidresa som 17-åring.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
+    },
+    {
+      "title": "Dousa om nya rollen: ”Above my pay grade”",
+      "url": "https://omni.se/dousa-om-nya-rollen-above-my-pay-grade/a/7PK4vv",
+      "published": "Fri, 04 Dec 2026 10:05:03 GMT",
+      "description": "Benjamin Dousa byter portfölj – från bistånds- och handelsminister till migrationsminister.",
+      "sourceId": "omni",
+      "sourceName": "Omni"
     },
     {
       "title": "Svenska elfordonstillverkaren Clean Motion i konkurs",
@@ -86,14 +828,6 @@
       "sourceName": "Feber"
     },
     {
-      "title": "Lundaskola får nytt kök för nästan 50 miljoner",
-      "url": "https://www.sydsvenskan.se/lund/lundaskola-far-nytt-kok-for-nastan-50-miljoner/",
-      "published": "Fri, 04 Dec 2026 10:00:00 GMT",
-      "description": "Storköket producerar tusentals portioner mat om dagen till hela Lund. Men lokalerna är gamla och slitna. Nu lägger kommunen nästan 50 miljoner kronor på att riva och bygga om köket från grunden. Det ska dessutom kunna användas i kris.",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
-    },
-    {
       "title": "Skoförsäljarens succé – uppstickaren hotar Italiens giganter",
       "url": "https://www.sydsvenskan.se/sport/skoforsaljarens-succe-uppstickaren-hotar-italiens-giganter/",
       "published": "Fri, 04 Dec 2026 10:00:00 GMT",
@@ -102,12 +836,12 @@
       "sourceName": "Sydsvenskan"
     },
     {
-      "title": "Bostadsbyggandet bromsar i Storbritannien",
-      "url": "https://www.di.se/live/bostadsbyggandet-bromsar-i-storbritannien/",
-      "published": "Fri, 04 Dec 2026 09:58:47 GMT",
-      "description": "Nedgången i det brittiska bostadsbyggandet fördjupades i november, den djupaste nedgången på nästan ett år. Det rapporterar Bloomberg News.",
-      "sourceId": "di",
-      "sourceName": "Dagens industri"
+      "title": "Lundaskola får nytt kök för nästan 50 miljoner",
+      "url": "https://www.sydsvenskan.se/lund/lundaskola-far-nytt-kok-for-nastan-50-miljoner/",
+      "published": "Fri, 04 Dec 2026 10:00:00 GMT",
+      "description": "Storköket producerar tusentals portioner mat om dagen till hela Lund. Men lokalerna är gamla och slitna. Nu lägger kommunen nästan 50 miljoner kronor på att riva och bygga om köket från grunden. Det ska dessutom kunna användas i kris.",
+      "sourceId": "sydsvenskan",
+      "sourceName": "Sydsvenskan"
     },
     {
       "title": "Expert: ”Bitcoinraset är överdrivet”",
@@ -118,38 +852,6 @@
       "sourceName": "Omni"
     },
     {
-      "title": "Hela listan: Här är Kristerssons nya regering",
-      "url": "https://www.di.se/nyheter/hela-listan-har-ar-kristerssons-nya-regering/",
-      "published": "Fri, 04 Dec 2026 09:57:41 GMT",
-      "description": "Elisabeth Thand Ringqvist (C) blir ny näringsminister och Ebba Busch intar posten som utrikesminister (KD). Det finns flera nykomlingar i Ulf Kristerssons nya regering och flera tidigare statsråd får nu nya uppdrag.",
-      "sourceId": "di",
-      "sourceName": "Dagens industri"
-    },
-    {
-      "title": "Borg om nya regeringen: ”Väntad och naturlig”",
-      "url": "https://www.di.se/nyheter/borg-om-nya-regeringen-vantad-och-naturlig/",
-      "published": "Fri, 04 Dec 2026 09:57:20 GMT",
-      "description": "Ulf Kristersson (M) har presenterat sin nya regering. Tidigare finansministern Anders Borg (M) anser att uppdelningen mellan partierna är naturlig – men pekar också ut tydliga utmaningar för både den nya utrikesministern Ebba Busch (KD) och näringsministern Elisabeth Thand Rinqvi",
-      "sourceId": "di",
-      "sourceName": "Dagens industri"
-    },
-    {
-      "title": "Svenska dominansen fortsätter – trippel igen",
-      "url": "https://www.sydsvenskan.se/sport/svenska-dominansen-fortsatter-trippel-igen/",
-      "published": "Fri, 04 Dec 2026 09:57:19 GMT",
-      "description": "De svenska skiddamernas dominans i världscupen fortsätter. Frida Karlsson vann milloppet i Trondheim, före Linn Svahn och Ebba Andersson. Tyskan Victoria Carl, som gjorde comeback efter en 18 månaders dopningsavstängning, imponerade och slutade fyra.",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
-    },
-    {
-      "title": "Sporten Direkt",
-      "url": "https://www.sydsvenskan.se/sport/sydsvenskan-sport-direkt-de-senaste-nyheterna/",
-      "published": "Fri, 04 Dec 2026 09:56:59 GMT",
-      "description": "Följ nyhetsflödet i Sporten Direkt. Först med det senaste i sportens värld.",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
-    },
-    {
       "title": "LO: Regeringen har misslyckats – nu måste fler få jobb",
       "url": "https://omni.se/lo-regeringen-har-misslyckats-nu-maste-fler-fa-jobb/a/nLAOxa",
       "published": "Fri, 04 Dec 2026 09:56:33 GMT",
@@ -158,12 +860,12 @@
       "sourceName": "Omni"
     },
     {
-      "title": "Här är nya ministrarna",
-      "url": "https://www.di.se/ditv/borsmorgon/har-ar-nya-ministrarna/",
-      "published": "Fri, 04 Dec 2026 09:56:25 GMT",
-      "description": "",
-      "sourceId": "di",
-      "sourceName": "Dagens industri"
+      "title": "10 mystiska bilder från Mars som fått oss att undra – vad är det vi ser?",
+      "url": "https://www.nyteknik.se/rymden/10-mystiska-bilder-fran-mars-som-fatt-oss-att-undra-vad-aer-det-vi-ser/4518428",
+      "published": "Fri, 04 Dec 2026 10:50:00 +0100",
+      "description": "Ett ansikte, pyramider, en råtta, en dörr. Marsrovrar och satelliter har skickat hem bilder på allt det här. Men vad är det egentligen vi ser?",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Ny svensk trippel när Frida Karlsson vann i Trondheim",
@@ -198,44 +900,12 @@
       "sourceName": "Omni"
     },
     {
-      "title": "Lundaforskare gripen i Frankrike",
-      "url": "https://www.sydsvenskan.se/sverige/svensk-aktivist-gripen-i-frankrike/",
-      "published": "Fri, 04 Dec 2026 09:38:10 GMT",
-      "description": "Den svenske forskaren, klimatförfattaren och politiske aktivisten Andreas Malm har gripits av polis i Frankrike, enligt uppgifter till Le Parisien.",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
-    },
-    {
       "title": "Andersson: ”Kristersson saknar plan”",
       "url": "https://www.sydsvenskan.se/sverige/andersson-kristersson-saknar-plan/",
       "published": "Fri, 04 Dec 2026 09:37:09 GMT",
       "description": "Socialdemokraternas ledare Magdalena Andersson säger till Expressen att Ulf Kristersson (M) saknar plan för hur han ska få igenom sin politik.",
       "sourceId": "sydsvenskan",
       "sourceName": "Sydsvenskan"
-    },
-    {
-      "title": "”Bortglömt skaldjur” på årets Nobeltallrik",
-      "url": "https://www.sydsvenskan.se/sverige/de-lagar-arets-nobelmat/",
-      "published": "Fri, 04 Dec 2026 09:33:34 GMT",
-      "description": "Arv och innovation blir temat på årets Nobelfest. Michelinkocken Jacob Holmström och prisbelönta konditorn Frida Bäcke kommer att stå för det som serveras. – Det är en urladdning. Man planerar den här middagen i flera månader, säger Jacob Holmström.",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
-    },
-    {
-      "title": "Borg: Bra sätt att bygga en alliansregering",
-      "url": "https://www.di.se/ditv/borsmorgon/borg-bra-satt-att-bygga-en-alliansregering/",
-      "published": "Fri, 04 Dec 2026 09:33:01 GMT",
-      "description": "Tidigare finansministern Anders Borg om det politiska läget och den nya regeringen.",
-      "sourceId": "di",
-      "sourceName": "Dagens industri"
-    },
-    {
-      "title": "Han är rikast i Europa – passerar lyxägaren",
-      "url": "https://www.di.se/live/han-ar-rikast-i-europa-passerar-lyxagaren/",
-      "published": "Fri, 04 Dec 2026 09:30:34 GMT",
-      "description": "Den spanska H&M-konkurrenten Inditex grundare Amancio Ortega passerar det franska lyxkonglomeratet LVMH:s huvudägare Bernard Arnault och är nu rikast i Europa. Det rapporterar Bloomberg.",
-      "sourceId": "di",
-      "sourceName": "Dagens industri"
     },
     {
       "title": "Mange Schmidt och Kishti Tomita släpper jullåt",
@@ -254,28 +924,12 @@
       "sourceName": "Tjock"
     },
     {
-      "title": "Kristersson: Folket vill se samarbete i politiken",
-      "url": "https://www.sydsvenskan.se/sverige/sa-blir-nya-regeringens-politik/",
-      "published": "Fri, 04 Dec 2026 09:28:40 GMT",
-      "description": "Statsminister Ulf Kristersson pekar på utmaningar för sin nya regering. – Den här mandatperioden kommer inte bli som den förra, säger han.",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
-    },
-    {
       "title": "”Nödsituation” vid rysk atomanläggning – fem döda",
       "url": "https://www.sydsvenskan.se/varlden/nodsituation-pa-rysk-atomanlaggning-fem-doda/",
       "published": "Fri, 04 Dec 2026 09:25:36 GMT",
       "description": "En ”nödsituation med allvarliga konsekvenser” har uppstått vid en kärnvapenanläggning i ryska Nizjnij Novgorod, enligt ryska medier. Fem personer rapporteras ha omkommit.",
       "sourceId": "sydsvenskan",
       "sourceName": "Sydsvenskan"
-    },
-    {
-      "title": "Kallar upp Ryssland efter fejksamtal: ”Grovt och löjligt”",
-      "url": "https://www.di.se/nyheter/kallar-upp-ryssland-efter-fejksamtal-grovt-och-lojligt/",
-      "published": "Fri, 04 Dec 2026 09:24:43 GMT",
-      "description": "En utskrift av ett fabricerat samtal om Ukraina mellan Frankrikes Emmanuel Macron och Storbritanniens Andy Burnham sprids flitigt i Ryssland. Det är uppenbart förfalskat, frågan är varför, säger den brittiska Moskva-ambassadören Nigel Casey enligt nyhetsbyrån AFP.",
-      "sourceId": "di",
-      "sourceName": "Dagens industri"
     },
     {
       "title": "Näringslivet ställer krav direkt: ”Dags att leverera”",
@@ -286,14 +940,6 @@
       "sourceName": "Omni"
     },
     {
-      "title": "Det här talar för en mildare ränteresa 2027",
-      "url": "https://www.di.se/analys/det-har-talar-for-en-mildare-ranteresa-2027/",
-      "published": "Fri, 04 Dec 2026 09:20:35 GMT",
-      "description": "Inflationen tog ett stort kliv uppåt i november. Men det underliggande pristrycket är klart lägre än vad Riksbanken räknat med. Det talar för en mildare ränteresa 2027.",
-      "sourceId": "di",
-      "sourceName": "Dagens industri"
-    },
-    {
       "title": "Nya vargvalpar i Bergaskogsreviret utanför Mullsjö – se den unika filmen",
       "url": "https://www.svt.se/nyheter/lokalt/jonkoping/nya-vargvalpar-i-bergaskogsreviret-utanfor-mullsjo-se-den-unika-filmen",
       "published": "Fri, 04 Dec 2026 10:17:00 +0100",
@@ -302,52 +948,12 @@
       "sourceName": "SVT Nyheter"
     },
     {
-      "title": "Åkesson oroas: Kärnkraften ”tappar fart” i nya regeringen",
-      "url": "https://www.di.se/nyheter/akesson-oroas-karnkraften-tappar-fart-i-nya-regeringen/",
-      "published": "Fri, 04 Dec 2026 09:15:59 GMT",
-      "description": "SD-ledaren Jimmie Åkesson säger att han oroas av ”fokusförflyttningen till havs- och vindkraft” i regeringsförklaringen. Det uppgav SD-ledaren i bland annat Di TV.",
-      "sourceId": "di",
-      "sourceName": "Dagens industri"
-    },
-    {
       "title": "Analyser: ”Flera spännande val – och ett nytt fokus”",
       "url": "https://omni.se/analys-flera-spannande-ministerval-tydliga-spar-av-c/a/OyQeqE",
       "published": "Fri, 04 Dec 2026 09:14:13 GMT",
       "description": "Det är uppenbart att ett nytt parti tagit plats i regeringen, säger Ekots inrikespolitiska kommentator Helena Gissén efter att Ulf Kristersson presenterat sin nya regeringsförklaring.",
       "sourceId": "omni",
       "sourceName": "Omni"
-    },
-    {
-      "title": "Stockholmsbörsen öppnar nedåt",
-      "url": "https://www.di.se/live/stockholmsborsen-oppnar-nedat-Hs4ES/",
-      "published": "Fri, 04 Dec 2026 09:14:10 GMT",
-      "description": "Stockholmsbörsen öppnar fredagshandeln nedåt efter sex raka uppgångsdagar och nya stängningsrekord på torsdagen.",
-      "sourceId": "di",
-      "sourceName": "Dagens industri"
-    },
-    {
-      "title": "Born vill inte gå på semester som förlorare: ”Viktigt att vinna”",
-      "url": "https://www.sydsvenskan.se/sport/born-vill-inte-ga-pa-semester-som-forlorare-viktigt-att-vinna/",
-      "published": "Fri, 04 Dec 2026 09:11:54 GMT",
-      "description": "1–2 mot Djurgården och 1–2 mot Brynäs. Redhawks fortsätter att gå tungt hemma i Malmö arena. – Men ett klart fall framåt, nu åkte vi åtminstone skridsko, sa Isac Born, ytterforward i Redhawks.",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
-    },
-    {
-      "title": "Skandalstjärnan Kyrgios tillbaka",
-      "url": "https://www.sydsvenskan.se/sport/skandalstjarnan-kyrgios-tillbaka/",
-      "published": "Fri, 04 Dec 2026 09:11:32 GMT",
-      "description": "Den skandalomsusade tennisspelaren Nick Kyrgios gör comeback efter kokainavstängningen.",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
-    },
-    {
-      "title": "Se när svenske målvakten blev målskytt i NHL i natt",
-      "url": "https://www.sydsvenskan.se/sport/se-nar-svenske-malvakten-blev-malskytt-i-nhl-i-natt/",
-      "published": "Fri, 04 Dec 2026 09:11:12 GMT",
-      "description": "Målvakten Jesper Wallstedt gjorde mål när hans Minnesota vann borta mot LA Kings med 5–3 i natt. Han är därmed den tredje svenska målvakten att göra mål i NHL genom historien.",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
     },
     {
       "title": "Kristersson: ”82 dagar sedan valet – vi är redo att jobba”",
@@ -374,22 +980,6 @@
       "sourceName": "Omni"
     },
     {
-      "title": "”Nödsituation” på rysk kärnanläggning",
-      "url": "https://www.di.se/nyheter/nodsituation-pa-rysk-karnanlaggning/",
-      "published": "Fri, 04 Dec 2026 09:06:03 GMT",
-      "description": "En ”nödsituation med allvarliga konsekvenser” har uppstått på en kärnvapenanläggning i ryska Nizjnij Novgorod, enligt ryska medier. Fem personer rapporteras ha omkommit",
-      "sourceId": "di",
-      "sourceName": "Dagens industri"
-    },
-    {
-      "title": "Poromaa sjuk – missar dagens världscup",
-      "url": "https://www.sydsvenskan.se/sport/poromaa-sjuk-missar-dagens-varldscup/",
-      "published": "Fri, 04 Dec 2026 09:04:22 GMT",
-      "description": "William Poromaa missar dagens världscuptävling i Trondheim. Den svenska skidstjärnan är förkyld.",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
-    },
-    {
       "title": "Kina vill hindra folk från att bli kära i robotarna",
       "url": "https://omni.se/kina-vill-hindra-folk-fran-att-bli-kara-i-robotarna/a/8P67vE",
       "published": "Fri, 04 Dec 2026 09:03:59 GMT",
@@ -404,14 +994,6 @@
       "description": "Jonna Sundling och Alvar Myhlback valde att köra försäsongsträning i egen regi, utanför skidlandslaget. Det får ekonomiska konsekvenser, skriver Aftonbladet. Duon blir utan bonuspengar.",
       "sourceId": "sydsvenskan",
       "sourceName": "Sydsvenskan"
-    },
-    {
-      "title": "USA:s hot: Inför inte sjöfartsskatt",
-      "url": "https://www.di.se/live/usa-s-hot-infor-inte-sjofartsskatt/",
-      "published": "Fri, 04 Dec 2026 09:02:15 GMT",
-      "description": "USA hotar världens sjöfartsnationer: De som stödjer en föreslagen koldioxidskatt på sjöfarten kommer att straffas.",
-      "sourceId": "di",
-      "sourceName": "Dagens industri"
     },
     {
       "title": "100 miljoner till utemiljöer – men bröderna får vänta på ny skejtpark",
@@ -446,22 +1028,6 @@
       "sourceName": "Omni"
     },
     {
-      "title": "Förvaltarens bästa köplägen just nu",
-      "url": "https://www.di.se/ditv/borsmorgon/forvaltarens-basta-koplagen-just-nu/",
-      "published": "Fri, 04 Dec 2026 08:57:41 GMT",
-      "description": "Mattias Eriksson på PAM Capital i samtal om marknaden, sin portfölj och vilka aktier som har uppsida.",
-      "sourceId": "di",
-      "sourceName": "Dagens industri"
-    },
-    {
-      "title": "Di:s avslöjande bekräftas: Ebba Busch ny utrikesminister",
-      "url": "https://www.di.se/nyheter/di-s-avslojande-bekraftas-ebba-busch-ny-utrikesminister/",
-      "published": "Fri, 04 Dec 2026 08:57:39 GMT",
-      "description": "Statsminister Ulf Kristersson meddelade på fredagen att Kristdemokraternas partiledare Ebba Busch blir ny utrikesminister. Därmed bekräftas Di:s avslöjande från i onsdags.",
-      "sourceId": "di",
-      "sourceName": "Dagens industri"
-    },
-    {
       "title": "Åkesson: ”Väldigt mycket ord – väldigt fluffigt”",
       "url": "https://omni.se/akesson-om-regeringsforklaringen-valdigt-fluffigt/a/pMA446",
       "published": "Fri, 04 Dec 2026 08:50:55 GMT",
@@ -494,38 +1060,6 @@
       "sourceName": "Omni"
     },
     {
-      "title": "De lagar årets Nobelmat",
-      "url": "https://www.di.se/nyheter/de-lagar-arets-nobelmat/",
-      "published": "Fri, 04 Dec 2026 08:43:13 GMT",
-      "description": "Arv och innovation blir temat på årets Nobelfest. Michelinkocken Jacob Holmström och Frida Bäcke kommer att stå för det som serveras.",
-      "sourceId": "di",
-      "sourceName": "Dagens industri"
-    },
-    {
-      "title": "Bankbjässen säljstämplar H&M",
-      "url": "https://www.di.se/live/bankbjassen-saljstamplar-hochm/",
-      "published": "Fri, 04 Dec 2026 08:42:53 GMT",
-      "description": "Den tyska storbanken Deutsche Bank har sänkt sin rekommendation för modejätten H&M från behåll till sälj. Även riktkursen skruvas ned något.",
-      "sourceId": "di",
-      "sourceName": "Dagens industri"
-    },
-    {
-      "title": "Borgarrådet gör Stockholm till en tråkigare stad",
-      "url": "https://www.di.se/debatt/borgarradet-gor-stockholm-till-en-trakigare-stad/",
-      "published": "Fri, 04 Dec 2026 08:41:28 GMT",
-      "description": "Det är svårt att kalla sig stadslivsborgarråd samtidigt som man driver en politik som gör stadslivet fattigare. Vi behöver fler kvarterskrogar, men färre pekpinnar. Mer stadsliv, men mindre byråkrati, skriver Dennis Wedin (M), oppositionsborgarråd.",
-      "sourceId": "di",
-      "sourceName": "Dagens industri"
-    },
-    {
-      "title": "Pourmokhtari slutar – får ny ministerpost",
-      "url": "https://www.sydsvenskan.se/sverige/pourmokhtari-slutar-far-ny-ministerpost/",
-      "published": "Fri, 04 Dec 2026 08:41:23 GMT",
-      "description": "Den liberala profilen Romina Pourmokhtari lämnar jobbet som klimat- och miljöminister.",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
-    },
-    {
       "title": "Bitcoin rasar efter kvantkryptovarning",
       "url": "https://feber.se/samhalle/bitcoin-rasar-efter-kvantkryptovarning/500418/?utm_source=rss&utm_medium=feed",
       "published": "Fri, 04 Dec 2026 08:40:00 GMT",
@@ -545,7 +1079,7 @@
       "title": "Niels Paarup-Petersen (C) blir ny kultur- och demokratiminister",
       "url": "https://www.svt.se/kultur/nils-parup-petersen-c-blir-ny-kulturminister",
       "published": "Fri, 04 Dec 2026 09:34:15 +0100",
-      "description": "Centerpartisten Niels Paarup-Petersen har tidigare främst profilerat sig inom frågor som rör utbildning, migration och AI och har ingen kulturbakgrund.",
+      "description": "Centerpartisten Niels Paarup-Petersen har tidigare främst profilerat sig inom frågor som rör utbildning, migration och AI och har ingen kulturbakgrund. Han säger till Kulturnyheterna att han ska jobba för att säkra frihet, att kulturen ska leva i hela landet och att pengar ska åt",
       "sourceId": "svt",
       "sourceName": "SVT Nyheter"
     },
@@ -574,44 +1108,12 @@
       "sourceName": "Feber"
     },
     {
-      "title": "Gammal skolkamrat misstänks ha utsatts för mordförsök",
+      "title": "Åtal: Ville hämnas plågoande – dök upp med pistol",
       "url": "https://omni.se/gammal-skolkamrat-misstanks-ha-utsatts-for-mordforsok/a/4E1XOE",
       "published": "Fri, 04 Dec 2026 08:27:11 GMT",
-      "description": "Han var mobbad i skolan. Arton år senare misstänks han ha sökt upp sin plågoande för att döda honom, skriver Sydsvenskan.",
+      "description": "En 30-årig man står åtalad för mordförsök efter att ha sökt upp en gammal skolkamrat med pistol, skriver Sydsvenskan.",
       "sourceId": "omni",
       "sourceName": "Omni"
-    },
-    {
-      "title": "Japan vill kraftigt höja försvarsutgifterna",
-      "url": "https://www.di.se/live/japan-vill-kraftigt-hoja-forsvarsutgifterna/",
-      "published": "Fri, 04 Dec 2026 08:17:32 GMT",
-      "description": "Japans regering överväger att öka försvarsutgifterna till 70.000 miljarder yen de kommande fem åren. Det uppger källor för Reuters.",
-      "sourceId": "di",
-      "sourceName": "Dagens industri"
-    },
-    {
-      "title": "Dödliga kraschen vid Triangeln – taxichauffören inför rätta",
-      "url": "https://www.sydsvenskan.se/malmo/dodliga-kraschen-vid-triangeln-taxichaufforen-infor-ratta/",
-      "published": "Fri, 04 Dec 2026 08:16:08 GMT",
-      "description": "En kvinna dog och två män blev svårt skadade efter att han kört på dem med sin taxi vid Triangeln förra våren. Bilen hade inga tekniska fel. I dag ska taxichauffören förklara sig i rätten – efter att ha skyllt på gaspedalen, på en cykel och till sist på att han inte minns.",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
-    },
-    {
-      "title": "Lägre inflation än väntat – räntehöjning kan dröja",
-      "url": "https://www.sydsvenskan.se/ekonomi/inflationen-stiger-energipriser-drar-uppat/",
-      "published": "Fri, 04 Dec 2026 08:11:50 GMT",
-      "description": "Lägre inflationssiffror än väntat stänger definitivt dörren för en räntehöjning i närtid, enligt en bedömare.",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
-    },
-    {
-      "title": "Börsen öppnar nedåt på bred front",
-      "url": "https://www.sydsvenskan.se/ekonomi/borsen-ser-ut-att-oppna-nedat/",
-      "published": "Fri, 04 Dec 2026 08:08:14 GMT",
-      "description": "Stockholmsbörsen inleder veckans sista handelsdag nedåt på bred front, i linje med börsnedgångar på andra håll i världen. OMXS-index har efter fem minuters handel gått ned 0,5 procent.",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
     },
     {
       "title": "Ekonomer: ”Ingen ko på isen” – men trenden fortsätter",
@@ -630,22 +1132,6 @@
       "sourceName": "Feber"
     },
     {
-      "title": "Fransk industri överraskar uppåt",
-      "url": "https://www.di.se/live/fransk-industri-overraskar-uppat/",
-      "published": "Fri, 04 Dec 2026 07:58:44 GMT",
-      "description": "Industriproduktionen i Frankrike ökade 1,7 procent i oktober jämfört med september, enligt landets statistikbyrå INSEE. Det var mer än väntat.",
-      "sourceId": "di",
-      "sourceName": "Dagens industri"
-    },
-    {
-      "title": "Efter LKP-skandalen: Alla kommunala chefers förmåner ska kartläggas",
-      "url": "https://www.sydsvenskan.se/lund/efter-lkp-skandalen-alla-kommunala-chefers-formaner-ska-kartlaggas/",
-      "published": "Fri, 04 Dec 2026 07:57:21 GMT",
-      "description": "Lunds kommun ska kartlägga vilka förmåner som ges till de högsta cheferna inom kommunen och dess bolag. Beslutet kommer efter Sydsvenskans avslöjanden om korruptionsskandalen på Lunds kommunala parkeringsbolag.",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
-    },
-    {
       "title": "Kristersson: Vill samarbeta med alla partier",
       "url": "https://omni.se/just-nu-kristersson-avger-sin-regeringsforklaring/a/0vKXQ2",
       "published": "Fri, 04 Dec 2026 07:56:05 GMT",
@@ -662,20 +1148,20 @@
       "sourceName": "Omni"
     },
     {
-      "title": "Lägre inflation än väntat: ”Höjning i december utesluten”",
-      "url": "https://www.di.se/ditv/borsmorgon/lagre-inflation-an-vantat-hojning-i-december-utesluten/",
-      "published": "Fri, 04 Dec 2026 07:51:24 GMT",
-      "description": "Amanda Sundström på SEB kommenterar inflationsutfallet och vad det betyder för Riksbanken.",
-      "sourceId": "di",
-      "sourceName": "Dagens industri"
-    },
-    {
       "title": "Wallstedt målskytt i NHL – slog till från egen kasse",
       "url": "https://omni.se/wallstedt-malskytt-i-nhl-slog-till-fran-egen-kasse/a/1vBXnJ",
       "published": "Fri, 04 Dec 2026 07:47:32 GMT",
       "description": "Jesper Wallstedt blev i natt den 19:e målvakten i NHL:s historia att göra mål. Målet kom i slutminuterna av matchen mot Los Angeles när han fick pucken till skänks och direkt drog i väg ett skott mot öppen kasse, skriver flera medier.",
       "sourceId": "omni",
       "sourceName": "Omni"
+    },
+    {
+      "title": "Uppgifter: Trögt för Open AI – missar interna försäljningsmål",
+      "url": "https://www.nyteknik.se/tech/uppgifter-troegt-foer-open-ai-missar-interna-foersaeljningsmal/4519772",
+      "published": "Fri, 04 Dec 2026 08:41:38 +0100",
+      "description": "Chat GPT-skaparen Open AI:s omsättning når inte upp till internt uppsatta mål.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Rodrigo Duterte inför rätta: ”Ville sprida fruktan”",
@@ -726,14 +1212,6 @@
       "sourceName": "Omni"
     },
     {
-      "title": "Drake ger konsert – i ”Fortnite”",
-      "url": "https://www.sydsvenskan.se/noje/drake-ger-konsert-i-fortnite/",
-      "published": "Fri, 04 Dec 2026 07:03:59 GMT",
-      "description": "Det är tre år sedan Drake senast gjorde en konsert. När den kanadensiske rapparen gör comeback på scenen sker det i spelet ”Fortnite”, uppger Billboard.",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
-    },
-    {
       "title": "Dyrare energi lyfter inflationen – men mindre än väntat",
       "url": "https://omni.se/dyrare-energi-lyfter-inflationen/a/OyQeb3",
       "published": "Fri, 04 Dec 2026 07:03:30 GMT",
@@ -750,10 +1228,10 @@
       "sourceName": "Omni"
     },
     {
-      "title": "Stockholmsbörsen öppnar nedåt efter sex raka plusdagar",
+      "title": "Stockholmsbörsen vänder upp – mot sjunde plusdagen",
       "url": "https://omni.se/stockholmsborsen-ser-ut-att-oppna-nedat-efter-sex-plusdagar/a/0vKbwE",
       "published": "Fri, 04 Dec 2026 07:00:52 GMT",
-      "description": "Stockholmsbörsen inleder fredagen på minus efter förnyad AI-oro. I går stängde det breda indexet OMXSPI på en ny rekordnivå. I öppningen står indexen som följer: · OMXS30: -0,6% · OMXSPI: -0,5%",
+      "description": "Stockholmsbörsen har vänt upp och handlas strax över nollan på fredagen efter en svag öppning. I går stängde det breda indexet OMXSPI på en ny rekordnivå. Vid 12.45-tiden står indexen som följer: · OMXS30: +0,1% · OMXSPI: +0,1% Den svenska KPIF-inflationen steg till 1,9 procent i",
       "sourceId": "omni",
       "sourceName": "Omni"
     },
@@ -790,20 +1268,12 @@
       "sourceName": "Omni"
     },
     {
-      "title": "Se hur Malmö förändrats – hela vägen till julafton",
-      "url": "https://www.sydsvenskan.se/malmo/se-hur-malmo-forandrats-hela-vagen-till-julafton-MG9S_/",
-      "published": "Fri, 04 Dec 2026 06:30:21 GMT",
-      "description": "Malmö – en stad i ständig förändring. Årets julkalender är tudelad. En bild visar dåtid och ett filmklipp visar hur platsen ser ut idag. Följ med på en historisk resa hela vägen till dopparedagen!",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
-    },
-    {
-      "title": "Superguiden 2026: Planera ditt nöjesår i Malmö – dag för dag",
-      "url": "https://www.sydsvenskan.se/dygnet-runt/superguiden-2026-planera-ditt-nojesar-i-malmo-dag-for-dag/",
-      "published": "Fri, 04 Dec 2026 06:16:49 GMT",
-      "description": "Festivaler, premiärer, konserter, utställningar, quiz, ståupp, krogöppningar och mycket mer. Dygnet Runt ger dig den bästa överblicken – dag för dag – av vad som händer i Malmös nöjesliv under 2026.",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
+      "title": "Nvidias vd pressas om Kina: Nvidia-chip smugglas i datorer",
+      "url": "https://www.nyteknik.se/tech/nvidias-vd-pressas-om-kina-nvidia-chip-smugglas-i-datorer/4519692",
+      "published": "Fri, 04 Dec 2026 07:35:00 +0100",
+      "description": "Jensen Huang pressas om misstänkt spion och Kina-smuggling – och erkänner ett misstag.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Rysk sprängämnesfabrik ska ha skadats i drönarattack",
@@ -830,22 +1300,6 @@
       "sourceName": "Omni"
     },
     {
-      "title": "Marvin flyttade till nya lokaler – du kan aldrig ana vad som hände sen",
-      "url": "https://www.sydsvenskan.se/kultur/marvin-flyttade-till-nya-lokaler-du-kan-aldrig-ana-vad-som-hande-sen/",
-      "published": "Fri, 04 Dec 2026 06:00:00 GMT",
-      "description": "Den brittiska restaurangen fortsätter med sitt koncept: kyckling på sommaren, paj på vintern. Nu är det otroligt nog ännu bättre.",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
-    },
-    {
-      "title": "Quiz: Känner du igen barnskådespelarna som vuxna?",
-      "url": "https://www.sydsvenskan.se/quiz/quiz-kanner-du-igen-barnskadespelarna-som-vuxna/",
-      "published": "Fri, 04 Dec 2026 06:00:00 GMT",
-      "description": "De kan dominera vår vardag under några år för att sedan försvinna helt från vårt medvetande. Men ibland dyker de upp som någon som gick i ens klass på högstadiet och ser exakt likadana ut som då. Eller inte alls. Testa dina kunskaper i barnen från film och tv!",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
-    },
-    {
       "title": "M-källor: Medveten strategi bakom ny allianstango",
       "url": "https://omni.se/m-kallor-medveten-strategi-bakom-ny-allianstango/a/4E1V2q",
       "published": "Fri, 04 Dec 2026 05:40:55 GMT",
@@ -862,28 +1316,12 @@
       "sourceName": "Omni"
     },
     {
-      "title": "Axnérs varning inför EM: Sverige måste hitta tillbaka",
-      "url": "https://www.sydsvenskan.se/sport/axner-ser-fragetecken-infor-em-en-angslighet/",
-      "published": "Fri, 04 Dec 2026 05:35:58 GMT",
-      "description": "Med bara dagar kvar till EM-premiären mot Tyskland blev förlusten mot Island i genrepet en väckarklocka för det svenska landslaget. Den blottade mental osäkerhet och en oroväckande låg lägstanivå, anser förbundskapten Tomas Axnér. – Jag tror alla måste gräva fram någonting inom s",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
-    },
-    {
-      "title": "Jakten på bultsaxligan – lyxmöblerna som försvann",
-      "url": "https://www.sydsvenskan.se/skane/jakten-pa-bultsaxligan-lyxmoblerna-som-forsvann/",
-      "published": "Fri, 04 Dec 2026 05:30:00 GMT",
-      "description": "En sommarnatt försvinner utemöbler värda nästan 400 000 kronor från en restaurang på Skeppsbron i Malmö. Kuppen visar sig vara del av en systematisk stöldvåg mot skånska krogar. Tjuvligan har riktat in sig på dyra lampor och exklusiva möbler från Grythyttan. Efter månader av span",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
-    },
-    {
-      "title": "Russell Brand vill överklaga dom",
-      "url": "https://www.sydsvenskan.se/noje/russell-brand-vill-overklaga-dom/",
-      "published": "Fri, 04 Dec 2026 05:17:20 GMT",
-      "description": "Den brittiske komikern Russell Brand har inlett processen om att överklaga sin dom för våldtäkt och sexuella övergrepp, uppger brittisk polis.",
-      "sourceId": "sydsvenskan",
-      "sourceName": "Sydsvenskan"
+      "title": "Brand i industribyggnad i Södertälje – förskola håller stängt",
+      "url": "https://www.svt.se/nyheter/lokalt/sodertalje/brand-i-stor-industribyggnad-i-sodertalje-kan-inte-radda",
+      "published": "Fri, 04 Dec 2026 06:31:07 +0100",
+      "description": "En stor industrilokal med flera angränsande verksamheter brinner i Södertälje. En förskola tvingas hålla stängt på grund av risk för gasexplosion i närområdet. Polisen har inlett en förundersökning om mordbrand. – Det här klarar vi inte av, hela kåken har brunnit ner, säger Kenne",
+      "sourceId": "svt",
+      "sourceName": "SVT Nyheter"
     },
     {
       "title": "I dag presenterar Kristersson sin nya regering",
@@ -892,6 +1330,14 @@
       "description": "I dag presenterar Ulf Kristersson ministrarna i sin nya regering. Bland annat väntas nya ministrar på posterna som utrikesminister och näringsminister.",
       "sourceId": "omni",
       "sourceName": "Omni"
+    },
+    {
+      "title": "Ville ha mer nytta av solcellerna – byggde eget sandbatteri",
+      "url": "https://www.nyteknik.se/energi/ville-ha-mer-nytta-av-solcellerna-byggde-eget-sandbatteri/4519229",
+      "published": "Fri, 04 Dec 2026 06:00:00 +0100",
+      "description": "Han byggde ett sandbatteri hemma på tomten. Nu lanserar de en större version. ”Vi har nästan 400 seriöst intresserade som väntar på att få köpa.”",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "”Pisksnärt” väntar – så får Sverige snart tyska elpriser",
@@ -966,7 +1412,7 @@
       "sourceName": "SVT Nyheter"
     },
     {
-      "title": "Brist på arrestvakter i Norrbotten – mordmisstänkt fick köras nonstop",
+      "title": "Brist på arrestvakter i Norrbotten – mordmisstänkt fick köras nästan 40 mil",
       "url": "https://www.svt.se/nyheter/lokalt/norrbotten/brist-pa-arrestvakter-i-norrbotten-mordmisstankt-fick-koras-nonstop",
       "published": "Fri, 04 Dec 2026 05:30:05 +0100",
       "description": "I våras tog polisregion Nord över vakthållningen av arrester i egen regi. Det har inte avhjälpt bristen på vakter, vilket märktes tydligt i samband med en mordrättegång i Gällivare förra veckan. – Någon borde skaffa sig en Sverigekarta, säger advokaten Magnus Müchler.",
@@ -1294,6 +1740,14 @@
       "sourceName": "Feber"
     },
     {
+      "title": "Bank-id efter AI-larmet: ”Ingen anledning att tidigarelägga vår plan”",
+      "url": "https://www.nyteknik.se/tech/bank-id-efter-ai-larmet-ingen-anledning-att-tidigarelaegga-var-plan/4519619",
+      "published": "Thu, 03 Dec 2026 17:30:00 +0100",
+      "description": "Finansinspektionen har uppmanat flera banker att kartlägga sin användning av kryptografi och planera för kvantsäkra lösningar. Samtidigt håller bolaget bakom Bank-id fast vid sin tidsplan.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "SD markerar sin makt över budgeten",
       "url": "https://www.svt.se/nyheter/inrikes/sd-markerar-sin-makt-over-budgeten",
       "published": "Thu, 03 Dec 2026 17:17:44 +0100",
@@ -1326,20 +1780,20 @@
       "sourceName": "Omni"
     },
     {
-      "title": "Robotcykeln UMV är en hejare på mountain bike",
-      "url": "https://feber.se/pryl/robotcykeln-umv-ar-en-hejare-pa-mountain-bike/500377/?utm_source=rss&utm_medium=feed",
-      "published": "Thu, 03 Dec 2026 16:00:00 GMT",
-      "description": "Tar sig fram snabbare än en människa RAI Institute, ett amerikanskt robotföretag som samarbetat en hel del med Boston Dynamics genom åren, har visat upp en robotcykel som på egen hand kan ta sig fram på en mountainbikebana. Man kallar robotcykeln för Ultra Mobility Vehicle (UMV) ",
-      "sourceId": "feber",
-      "sourceName": "Feber"
-    },
-    {
       "title": "Ådahl: Budgetkaoset ändrar inget – förhandlar ej med SD",
       "url": "https://omni.se/adahl-budgetkaoset-andrar-inget-forhandlar-ej-med-sd/a/KLyaKe",
       "published": "Thu, 03 Dec 2026 15:48:24 GMT",
       "description": "Det pågår diskussioner inom Centerpartiet, Moderaterna, Kristdemokraterna och Liberalerna om huruvida de kan tänka sig att rösta på övergångsbudgeten, säger Centertoppen Martin Ådahl till TT.",
       "sourceId": "omni",
       "sourceName": "Omni"
+    },
+    {
+      "title": "”Vi behöver en AI-minister som gör svenskarna till tekniska pionjärer”",
+      "url": "https://www.nyteknik.se/debatt/vi-behoever-en-ai-minister-som-goer-svenskarna-till-tekniska-pionjaerer/4519648",
+      "published": "Thu, 03 Dec 2026 16:46:09 +0100",
+      "description": "DEBATT. På fredag tillträder Sveriges nya regering. Sverige behöver en ai-minister med mod att våga se möjligheterna för Sverige och förmåga att bygga tillit till tekniken, skriver Johan Snällfot, Lynxeye.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Sju av tio barnfamiljer har aldrig övat för brand hemma",
@@ -1358,12 +1812,12 @@
       "sourceName": "Omni"
     },
     {
-      "title": "Leapmotor börjar sälja B03 i Europa",
-      "url": "https://feber.se/bil/leapmotor-borjar-salja-b03-i-europa/500381/?utm_source=rss&utm_medium=feed",
-      "published": "Thu, 03 Dec 2026 15:30:00 GMT",
-      "description": "Ny billig elbil Vi har tidigare skrivit om Leapmotors modell B03X som är en eldriven crossover. Nu börjar tillverkaren sälja B03 utan X och det är en modell som inte är lika suvig, men precis som sitt syskon är den begåvad med en låg prislapp. Den visades upp på bilmässan i Paris",
-      "sourceId": "feber",
-      "sourceName": "Feber"
+      "title": "EU:s nya fusionsplan: Två anläggningar ska börja byggas 2029",
+      "url": "https://www.nyteknik.se/energi/eus-nya-fusionsplan-tva-anlaeggningar-ska-boerja-byggas-2029/4519439",
+      "published": "Thu, 03 Dec 2026 16:25:32 +0100",
+      "description": "EU-kommissionen har presenterat sin första fusionsstrategi. Målet är att ta två nya anläggningar i drift i början av 2030-talet.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Huang: Visste inte att Trump ägde aktier i Nvidia",
@@ -1382,28 +1836,12 @@
       "sourceName": "SVT Nyheter"
     },
     {
-      "title": "Här är vinnarna av årets app i App Store",
-      "url": "https://feber.se/mobil/har-ar-vinnarna-av-arets-app-i-app-store/500394/?utm_source=rss&utm_medium=feed",
-      "published": "Thu, 03 Dec 2026 15:10:00 GMT",
-      "description": "John Ternus är imponerad Apple har nu utsett vinnarna i årets App Store Awards. Totalt prisas 17 appar och spel: elva vinnare i plattformskategorierna och sex som får pris för kulturellt genomslag. \"Vi blir ständigt golvade av kreativiteten och hantverksskickligheten hos Apples u",
-      "sourceId": "feber",
-      "sourceName": "Feber"
-    },
-    {
       "title": "Klassisk supportersajt säger upp all sin personal",
       "url": "https://omni.se/klassisk-supportersajt-sager-upp-all-sin-personal/a/Brlzel",
       "published": "Thu, 03 Dec 2026 15:06:19 GMT",
       "description": "Supportersajten svenskafans.com drivs vidare utan redaktionell verksamhet, enligt ett meddelande på hemsidan.",
       "sourceId": "omni",
       "sourceName": "Omni"
-    },
-    {
-      "title": "Testa olika apokalypser på You vs. The Universe",
-      "url": "https://feber.se/internet/testa-olika-apokalypser-pa-you-vs-the-universe/500380/?utm_source=rss&utm_medium=feed",
-      "published": "Thu, 03 Dec 2026 15:00:00 GMT",
-      "description": "Vad händer om månen trillar ner på jorden? You vs. The Universe är en nysläppt simulator där användaren kan simulera olika katastrofscenarier och se hur stor möjlighet man skulle ha att överleva dem. Man kan till exempel kolla in hur det skulle se ut om jorden blev indragen i sol",
-      "sourceId": "feber",
-      "sourceName": "Feber"
     },
     {
       "title": "Novembers Steam survey är här: 32 GB kom och gick",
@@ -1422,46 +1860,6 @@
       "sourceName": "Omni"
     },
     {
-      "title": "Filmfotografen Jörgen Persson död – blev 90 år",
-      "url": "https://omni.se/filmfotografen-jorgen-persson-dod-blev-90-ar/a/2vdbJa",
-      "published": "Thu, 03 Dec 2026 14:46:38 GMT",
-      "description": "Den legendariske filmfotografen Jörgen Persson är död, rapporterar flera medier. Han blev 90 år.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
-    },
-    {
-      "title": "Hövding gör comeback efter konkursen",
-      "url": "https://omni.se/hovding-gor-comeback-efter-konkursen/a/JnJLLm",
-      "published": "Thu, 03 Dec 2026 14:40:30 GMT",
-      "description": "Cykelhjälmen Hövding, som fungerar som en airbag, gör comeback i en ny version och med nya ägare. Det framgår av ett pressmeddelande.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
-    },
-    {
-      "title": "Vilket väder har du upplevt?",
-      "url": "https://feber.se/mobil/vilket-vader-har-du-upplevt/500379/?utm_source=rss&utm_medium=feed",
-      "published": "Thu, 03 Dec 2026 14:30:00 GMT",
-      "description": "Nu kan du kolla upp det i Carrot Weather iPhone-appen CARROT Weather har uppdaterats med den nya funktionen Almanac, som låter dig blicka tillbaka på vilket väder du har upplevt genom åren. Istället för att bara visa statistik från en ort visar appen vädret du faktiskt har upplev",
-      "sourceId": "feber",
-      "sourceName": "Feber"
-    },
-    {
-      "title": "Polisen missar tusentals anmälningar om hatbrott",
-      "url": "https://omni.se/polisen-missar-tusentals-anmalningar-om-hatbrott/a/0vKgrJ",
-      "published": "Thu, 03 Dec 2026 14:28:22 GMT",
-      "description": "Polisen missar att markera tusentals anmälningar om hatbrott, rapporterar Ekot.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
-    },
-    {
-      "title": "Mohamsson möblerar om – Britz slutar som L-minister",
-      "url": "https://omni.se/mohamsson-moblerar-om-britz-slutar-som-l-minister/a/vkAVV4",
-      "published": "Thu, 03 Dec 2026 14:28:10 GMT",
-      "description": "L-ledaren Simona Mohamsson gör förändringar i sin laguppställning inför den nya mandatperioden, skriver TT. Bland annat slutar Johan Britz som arbetsmarknadsminister för att bli partiets ekonomisk-politiske talesperson.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
-    },
-    {
       "title": "Tredje man misstänkt i Onlyfans-utredning – har reseförbud",
       "url": "https://www.svt.se/nyheter/lokalt/uppsala/tredje-man-misstankt-i-onlyfans-utredning-har-reseforbud",
       "published": "Thu, 03 Dec 2026 15:26:08 +0100",
@@ -1470,20 +1868,20 @@
       "sourceName": "SVT Nyheter"
     },
     {
-      "title": "Oregelbundet på Wall Street – kryptobolag föll kraftigt",
-      "url": "https://omni.se/sura-miner-pa-wall-street-infor-oppning/a/BrlzMv",
-      "published": "Thu, 03 Dec 2026 14:08:55 GMT",
-      "description": "Börserna i USA pendlade fram och tillbaka under torsdagens handel. Alla de tre tunga indexen stängde runt nollstrecket.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
+      "title": "Stora anslutningar till elnätet pausas – ”för att värna elförsörjningen”",
+      "url": "https://www.nyteknik.se/energi/stora-anslutningar-till-elnaetet-pausas-foer-att-vaerna-elfoersoerjningen/4519590",
+      "published": "Thu, 03 Dec 2026 15:15:00 +0100",
+      "description": "Svenska kraftnät pausar alla nya större anslutningar till elnätet fram till nästa sommar.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
-      "title": "Trump förnekar plan på att peta Hegseth: ”En hårding”",
-      "url": "https://omni.se/trump-fornekar-plan-pa-att-peta-hegseth-en-harding/a/8P6xRQ",
-      "published": "Thu, 03 Dec 2026 14:06:05 GMT",
-      "description": "Uppgifterna om att Donald Trump tänker byta ut försvarsminister Pete Hegseth är falska, skriver presidenten på Truth Social.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
+      "title": "Elprischock: Jätterusning – högsta elpriset på flera år",
+      "url": "https://www.nyteknik.se/energi/elprischock-jaetterusning-hoegsta-elpriset-pa-flera-ar/4519578",
+      "published": "Thu, 03 Dec 2026 15:10:21 +0100",
+      "description": "Kontrasterna är samtidigt enorma – i Norrland blir det stundtals minuspriser.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Flicka från Jämtland omkom i Lofoten – ny rapport visar händelseförloppet",
@@ -1502,84 +1900,12 @@
       "sourceName": "SVT Nyheter"
     },
     {
-      "title": "Lego och vuxenleksaker bidrog till försäljningsrekord",
-      "url": "https://omni.se/lego-och-vuxenleksaker-bidrog-till-forsaljningsrekord/a/vkAV35",
-      "published": "Thu, 03 Dec 2026 14:00:02 GMT",
-      "description": "Årets handel under Black Week hos hemelektronikkedjan Elgiganten blev rekordstark. Det framgår av ett pressmeddelande.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
-    },
-    {
-      "title": "Fler problem med iPhone Duos gångjärn",
-      "url": "https://feber.se/mobil/fler-problem-med-iphone-duos-gangjarn/500378/?utm_source=rss&utm_medium=feed",
-      "published": "Thu, 03 Dec 2026 14:00:00 GMT",
-      "description": "Det är något som bubblar Efter att tidiga köpare av Apples vikbara telefon iPhone Duo slagit larm om sprickor i den inre skärmen kopplade till gångjärnet, dyker nu fler rapporter om hårdvarustrul upp. Enligt Bloomberg upplever användare även vad som ser ut som bubblor eller utbuk",
-      "sourceId": "feber",
-      "sourceName": "Feber"
-    },
-    {
-      "title": "Damberg efter mötet med M: ”Det är inte en bra budget”",
-      "url": "https://omni.se/damberg-efter-motet-med-m-det-ar-inte-en-bra-budget/a/9BOx6d",
-      "published": "Thu, 03 Dec 2026 13:54:02 GMT",
-      "description": "S-toppen Mikael Damberg är inte imponerad efter budgetmötet med Moderaterna och säger till SVT Nyheter att partiet inte lade fram några konkreta erbjudanden under mötet.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
-    },
-    {
       "title": "Rikard Borst efter dråpslaget på Husqvarna: ”Det var ganska väntat”",
       "url": "https://www.svt.se/nyheter/lokalt/jonkoping/rikard-borst-efter-drapslaget-pa-husqvarna-det-var-ganska-vantat",
       "published": "Thu, 03 Dec 2026 14:47:59 +0100",
       "description": "1000 tjänster ska bort från Husqvarna Group. Beskedet kommer efter en tuff tid där företaget nu aviserar miljardbesparingar. På företaget i Huskvarna var det en tryckt stämning idag.",
       "sourceId": "svt",
       "sourceName": "SVT Nyheter"
-    },
-    {
-      "title": "Unrwa-chefen vädjar till Sverige att återuppta stödet",
-      "url": "https://omni.se/unrwa-chefen-vadjar-till-sverige-att-ateruppta-stodet/a/1vBx7W",
-      "published": "Thu, 03 Dec 2026 13:42:21 GMT",
-      "description": "Det var ”osvenskt” av Sverige att dra in stödet till FN-organet Unrwa. Det säger Unrwa:s nya chef Christian Saunders till DN och vädjar samtidigt till Sveriges nya regering att omvärdera beslutet.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
-    },
-    {
-      "title": "Ännu färre EU-visum åt ryssar: ”Måste sätta press”",
-      "url": "https://omni.se/annu-farre-eu-visum-at-ryssar-maste-satta-press/a/0vKgp6",
-      "published": "Thu, 03 Dec 2026 13:42:06 GMT",
-      "description": "EU-länderna ska bli ännu mer restriktiva med visum till ryska medborgare. Det beslutar EU:s inrikes- och justitieministrar på dagens möte i Bryssel, rapporterar Reuters.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
-    },
-    {
-      "title": "Techjättar: Byt till kvantsäker kryptering så snart som möjligt",
-      "url": "https://feber.se/samhalle/techjattar-byt-till-kvantsaker-kryptering-sa-snart-som-mojligt/500385/?utm_source=rss&utm_medium=feed",
-      "published": "Thu, 03 Dec 2026 13:40:00 GMT",
-      "description": "Går ut med gemensam varning I ett ovanligt gemensamt uttalande uppmanar nu Apple, Amazon, Anthropic, Cloudflare, Google, Microsoft, OpenAI och Oracle organisationer att skynda på övergången till post-kvantkryptering \"så snart som möjligt\". Uppmaningen kommer efter att amerikanska",
-      "sourceId": "feber",
-      "sourceName": "Feber"
-    },
-    {
-      "title": "Vilma Andersson ville bryta sig in i kylrum för döda",
-      "url": "https://omni.se/vilma-andersson-ville-bryta-sig-in-i-kylrum-for-doda/a/kMRKAa",
-      "published": "Thu, 03 Dec 2026 13:37:25 GMT",
-      "description": "Vilma Andersson berättar i polisförhör att han planerade att bryta sig in i kylrum där döda förvaras, skriver DN.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
-    },
-    {
-      "title": "Trump kallar Nobelbråket ”djup pinsamhet” för Norge",
-      "url": "https://omni.se/trump-kallar-nobelbraket-djup-pinsamhet-for-norge/a/0vKgQ0",
-      "published": "Thu, 03 Dec 2026 13:35:58 GMT",
-      "description": "USA:s president Donald Trump ger sig in i det norska Nobelbråket och kallar det en ”djup pinsamhet” för Norge.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
-    },
-    {
-      "title": "Gemini 4 Live svarar tre gånger snabbare",
-      "url": "https://feber.se/internet/gemini-4-live-svarar-tre-ganger-snabbare/500372/?utm_source=rss&utm_medium=feed",
-      "published": "Thu, 03 Dec 2026 13:30:00 GMT",
-      "description": "Översätter 70 språk på under två sekunder Google har presenterat två nya ljudmodeller, Gemini 4 Live och Gemini 4 Live Translate, som båda är byggda för snabbare realtidssamtal, visuellt stöd och direktöversättning. Gemini 4 Live bjuder på över tre gånger snabbare svar och ett va",
-      "sourceId": "feber",
-      "sourceName": "Feber"
     },
     {
       "title": "Hade hagelgevär i gitarrfodral – sålde narkotika via snapchat",
@@ -1590,44 +1916,20 @@
       "sourceName": "SVT Nyheter"
     },
     {
-      "title": "Svenska kraftnät pausar nya stora elanslutningar",
-      "url": "https://feber.se/samhalle/svenska-kraftnat-pausar-nya-stora-elanslutningar/500388/?utm_source=rss&utm_medium=feed",
-      "published": "Thu, 03 Dec 2026 13:20:00 GMT",
-      "description": "Jobbigt för den som vill bygga nya datacenter Svenska kraftnät pausar alla nya större anslutningar till elnätet i sju månader framåt, fram till nästa sommar, rapporterar Sveriges Radio Ekot. Det har man bestämt sig för efter det stora antalet planerade datacenter, där man varnar ",
-      "sourceId": "feber",
-      "sourceName": "Feber"
-    },
-    {
-      "title": "Smsade mamma strax innan gripandet: ”Sov gott sen”",
-      "url": "https://omni.se/smsade-mamma-strax-innan-gripandet-sov-gott-sen/a/BrlzJw",
-      "published": "Thu, 03 Dec 2026 13:09:31 GMT",
-      "description": "Bara timmar innan Vilma Andersson greps av polis skickade han ett sms till sin mamma, rapporterar Expressen.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
-    },
-    {
-      "title": "Nästa år dundrar nya BMW Alpina B7 och XB7 in",
-      "url": "https://feber.se/bil/nasta-ar-dundrar-nya-bmw-alpina-b7-och-xb7-in/500374/?utm_source=rss&utm_medium=feed",
-      "published": "Thu, 03 Dec 2026 13:00:00 GMT",
-      "description": "Speed and power Den första produktionsmodellen från nya BMW ALPINA blir B7 och den kommer att lanseras under nästa år. Modellen som är en vass version av BMW 7-serie kommer även lite senare att få sällskap av XB7 som är en prestandafokuserad X7. Nu visas två kamouflerade prototyp",
-      "sourceId": "feber",
-      "sourceName": "Feber"
-    },
-    {
-      "title": "”Dödens handelsmän” lurade brasilianare till Rysslands krig – tömde deras konton",
-      "url": "https://omni.se/dodens-handelsman-lurade-brasilianare-till-rysslands-krig-tomde-deras-konton/a/ARlpJ3",
-      "published": "Thu, 03 Dec 2026 13:00:00 GMT",
-      "description": "24-årige Anderson de Oliveira Ferreira ville köpa en bil och ett hem till sin familj. Han ringde sin femåriga dotter från Ryssland och visade hur det låg snö på gatorna. De hade in…",
-      "sourceId": "omni",
-      "sourceName": "Omni"
-    },
-    {
       "title": "Quiz: Kan du reda ut USB-röran?",
       "url": "https://www.sweclockers.com/artikel/43502-quiz-kan-du-reda-ut-usb-roran",
       "published": "Thu, 03 Dec 2026 14:00:00 +0100",
       "description": "Rätt kabel, rätt watt och rätt håll på första försöket. Hur mycket kan du om USB?",
       "sourceId": "sweclockers",
       "sourceName": "SweClockers"
+    },
+    {
+      "title": "Svenska experter om skarpa AI-varningen: ”De vet om något”",
+      "url": "https://www.nyteknik.se/tech/svenska-experter-om-nsas-bradskande-ai-varning-de-vet-om-nagot/4519421",
+      "published": "Thu, 03 Dec 2026 13:56:04 +0100",
+      "description": "NSA:s order om att omedelbart kvantsäkra data antyder att ai-jättarna har visat upp ännu okänd teknik som kan slå ut dagens kryptering.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "800 patienter har hivtestats efter brister i tandvården",
@@ -1638,44 +1940,12 @@
       "sourceName": "SVT Nyheter"
     },
     {
-      "title": "Elpriset rusar till högsta dagsnivån på flera år",
-      "url": "https://omni.se/hogsta-elpriset-pa-flera-ar/a/dJlrnw",
-      "published": "Thu, 03 Dec 2026 12:51:21 GMT",
-      "description": "Elpriserna i sydligaste Sverige väntas rusa till i snitt 5,40 kronor/kWh på fredag, med toppar på över 8 kronor, skriver TT. Det är den dyraste dagsnivån på flera år.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
-    },
-    {
-      "title": "Prisjakt släpper app i ChatGPT – rusar på börsen",
-      "url": "https://omni.se/prisjakt-slapper-app-i-chatgpt-rusar-pa-borsen/a/lMEQ7G",
-      "published": "Thu, 03 Dec 2026 12:47:04 GMT",
-      "description": "Prisjakt lanserar en app för prisjämförelser i ChatGPT. Där kan användare jämföra priser och se tidigare prisnivåer på över 18 miljoner produkter från drygt 12 800 återförsäljare, enligt ett pressmeddelande från bolaget.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
-    },
-    {
-      "title": "500 utländska soldater ska avväpna Hamas i Gaza",
-      "url": "https://omni.se/500-utlandska-soldater-ska-avvapna-hamas-i-gaza/a/6PzVw3",
-      "published": "Thu, 03 Dec 2026 12:43:31 GMT",
-      "description": "Upp emot 500 internationella soldater ska placeras i Gaza under de kommande 60 dagarna, rapporterar AFP.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
-    },
-    {
-      "title": "Facket sågar SKR:s rapport: ”Otroligt verklighetsfrånvänd”",
-      "url": "https://omni.se/facket-sagar-skr-s-rapport-otroligt-verklighetsfranvand/a/KLybE4",
-      "published": "Thu, 03 Dec 2026 12:39:02 GMT",
-      "description": "Fackförbundet Kommunal kritiserar SKR:s nej till arbetstidsförkortning i den kommande avtalsrörelsen.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
-    },
-    {
-      "title": "Kristersson tackar världens ledare: ”Muchas gracias”",
-      "url": "https://omni.se/kristersson-tackar-varldens-ledare-muchas-gracias/a/yzR9ee",
-      "published": "Thu, 03 Dec 2026 12:35:23 GMT",
-      "description": "Grattisropen har strömmat in efter att Ulf Kristersson i måndags valdes till Sveriges statsminister. Inom loppet av 30 minuter på torsdagen publicerade M-ledaren 20 tack på fem språk på plattformen X, skriver Expressen.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
+      "title": "Amerikanska Nvidia-chip kopplas till iranska satellitattacker",
+      "url": "https://www.nyteknik.se/tech/amerikanska-nvidia-chip-kopplas-till-iranska-satellitattacker/4519484",
+      "published": "Thu, 03 Dec 2026 13:41:00 +0100",
+      "description": "Avancerade så kallade A800-chip tillverkade av amerikanska Nvidia användes för att träna en iransk satellit inför angrepp mot amerikanska mål.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Skolbranden i Gnarp",
@@ -1686,14 +1956,6 @@
       "sourceName": "SVT Nyheter"
     },
     {
-      "title": "Järnmeteoriten som slog ner utanför Enköping såld",
-      "url": "https://feber.se/vetenskap/jarnmeteoriten-som-slog-ner-utanfor-enkoping-sald/500375/?utm_source=rss&utm_medium=feed",
-      "published": "Thu, 03 Dec 2026 12:30:00 GMT",
-      "description": "Till Naturhistoriska riksmuseet Det har nu gått sex år sedan en 14 kilo tung järnmeteorit slog ner utanför Enköping. Den hittades av de två geologerna Anders Zetterqvist och Andreas Forsberg som efter många turer fram och tillbaka till slut fick behålla den. Kommer kanske visas u",
-      "sourceId": "feber",
-      "sourceName": "Feber"
-    },
-    {
       "title": "Därför har Östersunds kommun inte sökt bygglov: Är inte en parkering än",
       "url": "https://www.svt.se/nyheter/lokalt/jamtland/darfor-har-ostersunds-kommun-inte-sokt-bygglov-ar-inte-en-parkering-an",
       "published": "Thu, 03 Dec 2026 13:26:30 +0100",
@@ -1702,68 +1964,12 @@
       "sourceName": "SVT Nyheter"
     },
     {
-      "title": "John Waynes flygplats döps om efter vit makt-citat",
-      "url": "https://omni.se/john-waynes-flygplats-dops-om-efter-vit-makt-citat/a/PvROK0",
-      "published": "Thu, 03 Dec 2026 12:19:47 GMT",
-      "description": "1979 döptes en flygplats i Kalifornien efter den amerikanske västernskådespelaren John Wayne. Men nyligen började rasistiska citat från en gammal Wayne-intervju i Playboy cirkulera, vilket som fått myndigheter i delstaten att nu byta namn på flygplatsen, rapporterar flera medier.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
-    },
-    {
-      "title": "Republikaner och demokrater kräver Witkoffs avgång",
-      "url": "https://omni.se/republikaner-och-demokrater-kraver-witkoffs-avgang/a/z0g9qw",
-      "published": "Thu, 03 Dec 2026 12:19:06 GMT",
-      "description": "En grupp på 38 kongressledamöter från både Demokraterna och Republikanerna vill avsätta Donald Trumps ”särskilda sändebud” Steve Witkoff. Kravet ställs i ett brev som ledamöterna har skrivit under, rapporterar TT.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
-    },
-    {
       "title": "Hovrätten: Staten får tre miljoner för familjevillan i Eskilstuna",
       "url": "https://www.svt.se/nyheter/lokalt/sormland/hovratten-staten-far-3-miljoner-for-familjevillan-i-eskilstuna",
       "published": "Thu, 03 Dec 2026 13:12:03 +0100",
       "description": "Svea hovrätt ändrar tingsrättens dom och dömer en kvinna i Eskilstuna att betala staten 3,2 miljoner kronor för en villa som anses ha finansierats med pengar från brottslig verksamhet.",
       "sourceId": "svt",
       "sourceName": "SVT Nyheter"
-    },
-    {
-      "title": "Nvidiachip AI-tränade kinesisk satellit – användes av Iran",
-      "url": "https://omni.se/nvidiachip-ai-tranade-kinesisk-satellit-anvandes-av-iran/a/ARlxOx",
-      "published": "Thu, 03 Dec 2026 12:05:46 GMT",
-      "description": "AI-chip från Nvidia har använts för att träna AI-teknik till en kinesisk satellit som senare såldes till Irans revolutionsgarde. Satelliten har kopplats till iranska attacker mot amerikanska militärbaser i Mellanöstern, visar dokument som CNBC tagit del av.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
-    },
-    {
-      "title": "Mercedes lockar med 4,7 miljoner – för att sluta",
-      "url": "https://omni.se/mercedes-lockar-med-4-7miljoner-for-att-sluta/a/lMEQk7",
-      "published": "Thu, 03 Dec 2026 11:29:27 GMT",
-      "description": "Pressade biltillverkaren Mercedes erbjuder över 30 000 anställda i Tyskland stora avgångsvederlag för att sluta frivilligt.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
-    },
-    {
-      "title": "Brist på reservdelar till Iphone Duo",
-      "url": "https://omni.se/brist-pa-reservdelar-till-iphone-duo/a/Vxqdnl",
-      "published": "Thu, 03 Dec 2026 11:26:24 GMT",
-      "description": "Apple har brist på reservdelar till sin nya vikbara Iphone Duo, rapporterar Bloomberg.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
-    },
-    {
-      "title": "Julfriden är egentligen en vriden arm – detta betyder SD:s nya budgetbesked",
-      "url": "https://omni.se/julfriden-ar-egentligen-en-vriden-arm-detta-betyder-sd-s-nya-budgetbesked/a/8P6XGQ",
-      "published": "Thu, 03 Dec 2026 11:12:36 GMT",
-      "description": "Sverigedemokraterna har lämnat den andra delen i sitt ”startpaket” till den nya borgerliga fyrpartiregeringen. Men vad som låter som en julklapp handlar i själva verket om tvång.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
-    },
-    {
-      "title": "Analyser: Budgetbråket visar att SD gör som SD vill",
-      "url": "https://omni.se/analyser-budgetbraket-visar-att-sd-gor-som-sd-vill/a/nLAM75",
-      "published": "Thu, 03 Dec 2026 11:08:52 GMT",
-      "description": "Sverigedemokraternas budgetbesked må låta ”bedövande trist” men sätter i själva verket grundackordet för den nya regeringen, skriver Aftonbladets politiska kommentator Oisín Cantwell i en analys.",
-      "sourceId": "omni",
-      "sourceName": "Omni"
     },
     {
       "title": "Lucka 3: Dela juligt spelminne och vinn extern hårddisk",
@@ -1804,6 +2010,14 @@
       "description": "Husqvarna Group skär ner, nu ska runt 1000 tjänster bort. Vilka orter som drabbas är oklart, företaget har 11 900 anställda i hela världen. Eftersom det är på tjänstemannasidan som besparingarna kommer att ske finns det en risk att Sverige drabbas hårt.",
       "sourceId": "svt",
       "sourceName": "SVT Nyheter"
+    },
+    {
+      "title": "Skarpa varningen: Kvantsäkra känsliga data nu",
+      "url": "https://www.nyteknik.se/tech/nsas-och-techjaettarnas-skarpa-varning-kvantsaekra-kaensliga-data-nu/4519307",
+      "published": "Thu, 03 Dec 2026 10:44:58 +0100",
+      "description": "NSA och världens största teknikbolag går ut med en skarp varning – och uppmanar myndigheter och andra organisationer att gå över till kvantsäker kryptering.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Inhemsk fisk mer populär i Finland än i Sverige",
@@ -1862,12 +2076,28 @@
       "sourceName": "SVT Nyheter"
     },
     {
+      "title": "De utmanar svensk fjärrvärme med kärnreaktorer: ”Vi kan matcha priset”",
+      "url": "https://www.nyteknik.se/energi/de-vill-utmana-svensk-fjaerrvaerme-med-kaernreaktorer-vi-kan-matcha-priset/4519055",
+      "published": "Thu, 03 Dec 2026 06:30:00 +0100",
+      "description": "Kärnenergi kan bidra med konkurrenskraft och förutsägbarhet i framtidens fjärrvärme, enligt en ny rapport. Men förbränning och elektrifiering har en fortsatt viktig roll.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "Hysteri kring Tiger Woods återkomst: ”Han smälter bollen”",
       "url": "https://www.svt.se/sport/golf/hysteri-kring-tiger-woods-aterkomst-han-smalter-bollen",
       "published": "Thu, 03 Dec 2026 06:28:23 +0100",
       "description": "Det råder Tiger Woods-hysteri i golfvärlden. 50-åringen gör en omtalad comeback – och uppges vara i storform. – Det är galet, säger golfreportern Brad Faxon.",
       "sourceId": "svt",
       "sourceName": "SVT Nyheter"
+    },
+    {
+      "title": "Rapport: Avskaffa elområde 4 – värsta flaskhalsarna inte där",
+      "url": "https://www.nyteknik.se/energi/haer-aer-de-tio-stoersta-flaskhalsarna-i-elnaetet-ingen-i-sydligaste-sverige/4518906",
+      "published": "Thu, 03 Dec 2026 06:00:00 +0100",
+      "description": "Flaskhalsarna sitter längre upp i landet än man kan tro: “Anmärkningsvärt eftersom prisdifferenserna mellan SE4 och övriga är stora.”",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Ryzen 10000-serien kan nå över 6 GHz",
@@ -1942,6 +2172,14 @@
       "sourceName": "SVT Nyheter"
     },
     {
+      "title": "Sålde till Apple och Meta – nu är han med på 33-listan med tredje bolaget",
+      "url": "https://www.nyteknik.se/tech/salde-till-apple-och-meta-nu-aer-han-med-pa-33-listan-med-tredje-bolaget/4519091",
+      "published": "Wed, 02 Dec 2026 16:52:09 +0100",
+      "description": "Sveriges 33 främsta unga teknikbolag samlades på tisdagen på 33-listans final. En av dem på plats var Jan Erik Solem – som har varit med på listan med tre olika bolag. ”Jag gillar att bygga teknikföretag från grunden”, säger han.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "Detaljerna som sticker ut i mordutredningen i Rönninge",
       "url": "https://www.svt.se/nyheter/lokalt/sodertalje/detaljerna-som-sticker-ut-i-mordutredningen-i-ronninge",
       "published": "Wed, 02 Dec 2026 16:51:47 +0100",
@@ -1964,6 +2202,14 @@
       "description": "Keynoten sänds natten till 6 januari och lär bjuda på nya processorer för stationära.",
       "sourceId": "sweclockers",
       "sourceName": "SweClockers"
+    },
+    {
+      "title": "23 nya svarta hål upptäckta – rymdteleskop har kartlagt Vintergatan",
+      "url": "https://www.nyteknik.se/rymden/23-nya-svarta-hal-upptaeckta-gaia-har-kartlagt-vintergatan/4519005",
+      "published": "Wed, 02 Dec 2026 15:15:39 +0100",
+      "description": "Den europeiska rymdorganisationen Esa har släppt den hittills mest detaljerade kartan över Vintergatan.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Man i Sörmland döms för grovt djurplågeri",
@@ -2022,6 +2268,14 @@
       "sourceName": "SVT Nyheter"
     },
     {
+      "title": "Kina har testat vapen i rymden – Pentagon bekräftar uppgifterna",
+      "url": "https://www.nyteknik.se/rymden/kina-har-testat-vapen-i-rymden-pentagon-bekraeftar-uppgifterna/4518938",
+      "published": "Wed, 02 Dec 2026 13:43:22 +0100",
+      "description": "Ett nytt vapensystem har testats av Kina i rymden. Det kinesiska testet följer uppgifter om uppskjutningar av ryska kärnvapen och att USA bekräftat att de redan har vapen i omlopp runt jorden.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "Första VM-medaljen för Sara Junevik: ”Helt otroligt”",
       "url": "https://www.svt.se/sport/simning/forsta-vm-medaljen-for-sara-junevik",
       "published": "Wed, 02 Dec 2026 13:23:29 +0100",
@@ -2036,6 +2290,14 @@
       "description": "En berusad och påverkad man i 20-årsåldern levde rövare i en trappuppgång på Ålidhem i Umeå. Han ryckte i dörrar och försökte slå till två män som ingrep. – Han stökade runt där, säger Elin Andersson, presstalesperson hos polisen i region nord.",
       "sourceId": "svt",
       "sourceName": "SVT Nyheter"
+    },
+    {
+      "title": "Nu fimpar techprofilen alla dyra saas-tjänster: ”Utvecklar egna i stället”",
+      "url": "https://www.nyteknik.se/tech/nu-fimpar-techprofilen-jens-nylander-alla-dyra-saas-tjaenster-utvecklar-egna-i-staellet/4518154",
+      "published": "Wed, 02 Dec 2026 12:10:00 +0100",
+      "description": "Serieentreprenören Jens Nylanders nya bolag har snart bytt ut sin sista saastjänst. I stället används enbart egna verktyg, utvecklade med ai-agenter.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Jägarnas riksförbund om försvunna vargar: Kan finnas många orsaker",
@@ -2110,6 +2372,14 @@
       "sourceName": "SVT Nyheter"
     },
     {
+      "title": "Tyska raketbyggarna växlar upp – ny raket ska bli 101 meter hög",
+      "url": "https://www.nyteknik.se/rymden/tyska-raketbyggarna-vaexlar-upp-ny-raket-ska-bli-101-meter-hoeg/4518195",
+      "published": "Wed, 02 Dec 2026 10:12:48 +0100",
+      "description": "Isar Aerospace sköt tidigare i år upp de första satelliterna från kontinentala Europa. Nu har en ny större raket presenterats och en stor raketfabrik öppnats.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "S:t Eriks hyllar Stockholms skyddshelgon",
       "url": "https://tjock.se/strupen/st-eriks-hyllar-stockholms-skyddshelgon/500319/?utm_source=rss&utm_medium=feed",
       "published": "Wed, 02 Dec 2026 09:10:00 GMT",
@@ -2142,12 +2412,28 @@
       "sourceName": "SVT Nyheter"
     },
     {
+      "title": "Krisande Polestars oväntade triumf – bäst av alla vid minusgrader",
+      "url": "https://www.nyteknik.se/elbilar/krisande-polestars-ovaentade-triumf-baest-av-alla-vid-minusgrader/4518187",
+      "published": "Wed, 02 Dec 2026 08:33:29 +0100",
+      "description": "Kyla dränerar räckvidd och redan vid noll grader tappar elbilar drygt en femtedel av räckvidden.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "Jesper Bratt fick tänderna utslagna – lämnade isen när New Jersey vann",
       "url": "https://www.svt.se/sport/ishockey/jesper-bratt-fick-tanderna-utslagna-lamnade-isen-nar-new-jersey-vann",
       "published": "Wed, 02 Dec 2026 07:07:11 +0100",
       "description": "Jesper Bratt fick tänderna utslagna och blodet droppade på isen när hans New Jersey vann mot San Jose med 5–2. – Det handlar om mer än bara ett sår och en utslagen tand, säger tränaren Sheldon Keefe om skadan.",
       "sourceId": "svt",
       "sourceName": "SVT Nyheter"
+    },
+    {
+      "title": "Pumpkraftverket väcker oro – kan ge mer is på vindkraftverk",
+      "url": "https://www.nyteknik.se/energi/haer-aer-nya-planen-foer-pumpkraftverket-vattenfall-far-skarp-kritik/4518434",
+      "published": "Wed, 02 Dec 2026 06:00:00 +0100",
+      "description": "Vattenfall vill reglera en hel sjö med upp till tio meter – möter skarp kritik.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Nu är Sverige-id här",
@@ -2406,6 +2692,14 @@
       "sourceName": "SVT Nyheter"
     },
     {
+      "title": "Kommer AI snart knäcka internets lås? Det här vet vi om krypteringshotet",
+      "url": "https://www.nyteknik.se/tech/kommer-ai-snart-knaecka-internets-las-det-haer-vet-vi-om-krypteringshotet/4518581",
+      "published": "Tue, 01 Dec 2026 14:22:29 +0100",
+      "description": "Bankaffärer, privata meddelanden och statshemligheter skyddas av kryptering: matematiska problem som anses för svåra att lösa. Efter höstens ai-genombrott växer oron för att skyddsvallen är på väg att brista. I centrum står den berömda frågan om P = NP.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "Så reagerar Norrköpingsbor på regeringsbildningen",
       "url": "https://www.svt.se/nyheter/lokalt/ost/sa-reagerar-norrkopingsbor-pa-regeringsbildningen",
       "published": "Tue, 01 Dec 2026 14:15:35 +0100",
@@ -2428,6 +2722,14 @@
       "description": "Kortbane-VM i simning i Peking fick en flygande start med sex världsrekord bara den första dagen. Gretchen Walsh vann sin semifinal på 50 meter fjäril på 23,62 där Sara Junevik hade näst snabbaste tid. – Jag vill vara den bästa versionen av mig själv och hoppas att allt hårt arbe",
       "sourceId": "svt",
       "sourceName": "SVT Nyheter"
+    },
+    {
+      "title": "Elpriset skenade i södra Sverige – nära historiskt rekord",
+      "url": "https://www.nyteknik.se/energi/elpriset-skenade-i-soedra-sverige-naera-historiskt-rekord/4518366",
+      "published": "Tue, 01 Dec 2026 12:10:00 +0100",
+      "description": "Kärnkraften gick på sparlåga – samtidigt slog vindkraften nytt novemberrekord. •i Ny Tekniks elrapport.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Lucka 1: Perfekta pixlar och presentkort",
@@ -2460,6 +2762,22 @@
       "description": "I mars hittades en intagen på fängelset i Gävle död i sin cell. Nu visar Kriminalvårdens internutredning att mannen dog av en överdos av narkotiskt preparat.",
       "sourceId": "svt",
       "sourceName": "SVT Nyheter"
+    },
+    {
+      "title": "”Ny fond ska få lovande techbolag att stanna och växa i Sverige”",
+      "url": "https://www.nyteknik.se/debatt/ny-fond-ska-fa-lovande-techbolag-att-stanna-och-vaexa-i-sverige/4518419",
+      "published": "Tue, 01 Dec 2026 11:26:58 +0100",
+      "description": "DEBATT. Målet är en fond om minst 10 miljarder kronor. Den ska investera i onoterade företag i Sverige och Norden, exempelvis inom miljöteknik, deeptech, bioteknik och kvantteknik, skriver Kristina Alvendal, Accelerationskontoret.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "Sveriges 33 bästa startups: Här är de mest banbrytande unga teknikbolagen",
+      "url": "https://www.nyteknik.se/startup/sveriges-33-baesta-startups-haer-aer-de-mest-banbrytande-unga-teknikbolagen/4518322",
+      "published": "Tue, 01 Dec 2026 10:56:15 +0100",
+      "description": "Den viktigaste listan att ha koll på om du vill veta vilka som blir morgondagens viktiga svenska teknikbolag. Ny Teknik har utsett Sveriges 33 mest lovande teknikstartups 2026.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Matilda Ekeblad (M) efter regeringsbeskedet: ”Äntligen”",
@@ -2502,6 +2820,14 @@
       "sourceName": "SweClockers"
     },
     {
+      "title": "Elbilarna dominerar nybilsmarknaden – över hälften i november",
+      "url": "https://www.nyteknik.se/elbilar/elbilarna-dominerar-nybilsmarknaden-oever-haelften-i-november/4518331",
+      "published": "Tue, 01 Dec 2026 09:44:00 +0100",
+      "description": "Mer än varannan nyregistrerad bil var en elbil i november. Samtidigt ökade bilmarknaden.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "Windows kopieringstid är fortfarande en gissning",
       "url": "https://www.sweclockers.com/artikel/43490-windows-kopieringstid-ar-fortfarande-en-gissning",
       "published": "Tue, 01 Dec 2026 09:00:00 +0100",
@@ -2510,44 +2836,20 @@
       "sourceName": "SweClockers"
     },
     {
-      "title": "Flera busslinjer inställda utanför Umeå – på grund av halka",
-      "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/flera-busslinjer-installda",
-      "published": "Tue, 01 Dec 2026 08:29:57 +0100",
-      "description": "Ishalkan slog till rejält vid kusten under tisdagsmorgonen. Flera busslinjer kring Umeå ställdes in på grund av halkan. – Det är främst på mindre vägar kring Umeå-trakten. Det är väldigt, väldigt, halkigt, säger Elin Valfridsson, vd för Länstrafiken.",
-      "sourceId": "svt",
-      "sourceName": "SVT Nyheter"
+      "title": "Megafabrik ska föra Europa närmare oberoende i rymden",
+      "url": "https://www.nyteknik.se/rymden/megafabrik-i-belgien-ska-foera-europa-naermare-oberoende-i-rymden/4518111",
+      "published": "Tue, 01 Dec 2026 08:00:00 +0100",
+      "description": "Europas största satellitfabrik har invigts i Belgien. Satelliterna ska skjutas upp om några år och ge Europas myndigheter och försvar säker kommunikation.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
-      "title": "Bragdguldet 2026",
-      "url": "https://www.svt.se/sport/friidrott/bragdguldet-2026",
-      "published": "Tue, 01 Dec 2026 08:29:56 +0100",
-      "description": "Svenska Dagbladets guldmedalj, eller Bragdguldet, har delats ut sedan år 1925 och sedan 2001 delas priset ut på Svenska Idrottsgalan. Bragdguldet ges till ”årets främsta svenska idrottsbragd”. Pristagarna kan endast sammanlagt få utmärkelsen två gånger.",
-      "sourceId": "svt",
-      "sourceName": "SVT Nyheter"
-    },
-    {
-      "title": "Martin Ponsiluoma tillbaka i världscupen efter babylyckan",
-      "url": "https://www.svt.se/sport/skidskytte/martin-ponsiluoma-tillbaka-i-varldscupen-efter-babylyckan",
-      "published": "Tue, 01 Dec 2026 07:59:16 +0100",
-      "description": "Martin Ponsiluoma blev pappa – och stod över världscuppremiären i Kontiolax. Nu är han tillbaka i skidskyttecirkusen. 31-åringen är uttagen till helgens tävlingar i Hochfilzen.",
-      "sourceId": "svt",
-      "sourceName": "SVT Nyheter"
-    },
-    {
-      "title": "Nvidia-vd:n efter spionaffären: ”Tror inte jag delgav känslig info”",
-      "url": "https://www.svt.se/nyheter/utrikes/nvidias-vd-jensen-huang-ska-fragas-ut-i-senaten",
-      "published": "Tue, 01 Dec 2026 07:40:16 +0100",
-      "description": "Nvidias vd Jensen Huang ska frågas ut av amerikanska lagstiftare i kongressen under tisdagen. Han har under senaste tiden varit i blåsväder efter en otrohetsaffär med en kinesisk spion. – Jag tror inte att jag någonsin delgav känslig eller konfidentiell information om Nvidia, säg",
-      "sourceId": "svt",
-      "sourceName": "SVT Nyheter"
-    },
-    {
-      "title": "Misstänkt mordförsök i Landskrona – man hittad skadad",
-      "url": "https://www.svt.se/nyheter/lokalt/helsingborg/misstankt-mordforsok-i-landskrona-man-hittad-skadad",
-      "published": "Tue, 01 Dec 2026 06:41:00 +0100",
-      "description": "Polisen larmades under natten till en bostad i centrala Landskrona. På platsen hittades en man med stick- eller skärskador.",
-      "sourceId": "svt",
-      "sourceName": "SVT Nyheter"
+      "title": "Nu höjs bensin- och dieselpriset – så mycket dyrare blir det",
+      "url": "https://www.nyteknik.se/fordon/nu-hoejs-bensin-och-dieselpriset-sa-mycket-dyrare-blir-det-foer-dig/4517910",
+      "published": "Tue, 01 Dec 2026 06:00:00 +0100",
+      "description": "Skatten på bensin och diesel höjs. Vår grafik visar hur mycket dyrare det blir för dig.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Alternativ Nvidia-drivrutin utlovar högre prestanda på Linux",
@@ -2556,14 +2858,6 @@
       "description": "Nvdriver fungerar än så länge på modeller från Maxwell till Rubin.",
       "sourceId": "sweclockers",
       "sourceName": "SweClockers"
-    },
-    {
-      "title": "Mats Knutson: Här är vinnarna – och förlorarna",
-      "url": "https://www.svt.se/nyheter/inrikes/mats-knutson-har-ar-vinnarna-och-forlorarna",
-      "published": "Tue, 01 Dec 2026 05:51:02 +0100",
-      "description": "Efter 78 dagar och otaliga vändningar kunde riksdagen på måndagen till slut välja Sveriges nästa statsminister. Men klart är att turbulensen satt sina spår. Från höger till vänster finns både vinnare och förlorare i kampen om regeringsmakten.",
-      "sourceId": "svt",
-      "sourceName": "SVT Nyheter"
     },
     {
       "title": "POST S01E46: Community till undsättning!",
@@ -2582,6 +2876,30 @@
       "sourceName": "SweClockers"
     },
     {
+      "title": "”Sparkad och återinsatt – hur länge kan Nvidia-chefen ducka frågorna?”",
+      "url": "https://www.nyteknik.se/kroenikor/sparkad-och-aterinsatt-hur-laenge-kan-nvidia-chefen-huang-ducka-fragorna/4518128",
+      "published": "Mon, 30 Nov 2026 14:56:09 +0100",
+      "description": "Jensen Huang har kallats till förhör på tisdag i USA:s senat om Megaspeed-skandalen. Här är frågorna som alla vill ha svar på – och som vd:n inte kan komma undan, skriver Ny Tekniks Kalle Wiklund.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "Ny AI läser av ditt ansikte – bedömer risken att dö i förtid",
+      "url": "https://www.nyteknik.se/tech/ny-ai-laeser-av-ditt-ansikte-bedoemer-risken-att-doe-i-foertid/4518053",
+      "published": "Mon, 30 Nov 2026 13:57:46 +0100",
+      "description": "Danska forskare har varit med och tränat en ai-modell som visat sig vara bättre på att bedöma patienters risk att dö än befintliga metoder.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "”Ju förr AI-bubblan spricker desto bättre – vi överskattar tekniken”",
+      "url": "https://www.nyteknik.se/debatt/ju-foerr-ai-bubblan-spricker-desto-baettre-vi-oeverskattar-tekniken/4517959",
+      "published": "Mon, 30 Nov 2026 13:10:06 +0100",
+      "description": "DEBATT. Många kommer vara tacksamma i ett längre perspektiv om ai-bubblan spricker, och det finns en rad anledningar, skriver Mats Lewan.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "Snabbkoll: Har du någon gång köpt fel komponent?",
       "url": "https://www.sweclockers.com/artikel/43485-snabbkoll-har-du-nagon-gang-kopt-fel-komponent",
       "published": "Mon, 30 Nov 2026 12:00:00 +0100",
@@ -2590,12 +2908,28 @@
       "sourceName": "SweClockers"
     },
     {
+      "title": "Volkswagen ger elbilsägare betalt för varje timme bilen står inkopplad",
+      "url": "https://www.nyteknik.se/elbilar/volkswagen-ger-elbilsaegare-betalt-foer-varje-timme-bilen-star-inkopplad/4517031",
+      "published": "Mon, 30 Nov 2026 11:30:08 +0100",
+      "description": "Koppla in bilen hemma och få betalt per timme. I december lanserar VW:s laddbolag Elli en tjänst för dubbelriktad laddning.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "Fixa VRR-flimmer med Nvidia G-Sync Tweaks",
       "url": "https://www.sweclockers.com/artikel/43484-fixa-vrr-flimmer-med-nvidia-g-sync-tweaks",
       "published": "Mon, 30 Nov 2026 10:00:00 +0100",
       "description": "Utvecklaren bakom Profile Inspector förhindrar att [i]low framerate compensation[/i] aktiveras för tidigt.",
       "sourceId": "sweclockers",
       "sourceName": "SweClockers"
+    },
+    {
+      "title": "Här är ellastbilen en god affär – och här blir den stående",
+      "url": "https://www.nyteknik.se/fordon/jaetteprojektet-visar-naer-ellastbilar-aer-loensamma-och-naer-de-mest-far-sta-stilla/4517769",
+      "published": "Mon, 30 Nov 2026 06:00:00 +0100",
+      "description": "Svenska jätteprojektet: Åkeriet som siktar mot 100 procents eldrift – gruvmiljön där ellastbilens tunga batterier inte klarar konkurrensen.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Asrock lanserar AIO-kylare med genomskinligt vattenblock",
@@ -2614,12 +2948,28 @@
       "sourceName": "SweClockers"
     },
     {
+      "title": "Efter 150 år: Kopparnätets epok tar slut – ”Många oroliga”",
+      "url": "https://www.nyteknik.se/tech/efter-150-ar-kopparnaetets-epok-tar-slut-oro-foer-hur-det-ska-fungera/4517695",
+      "published": "Sun, 29 Nov 2026 12:00:00 +0100",
+      "description": "Efter nästan 150 år i drift stängs Sveriges kopparnät ned för gott. Den 30 november sätts punkt med ett sista symboliskt telefonsamtal.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "Onlinegalleri samlar klassiska grafikkortsdemon",
       "url": "https://www.sweclockers.com/artikel/43482-onlinegalleri-samlar-klassiska-grafikkortsdemon",
       "published": "Sun, 29 Nov 2026 09:00:00 +0100",
       "description": "GPU Demo Gallery har 44 spelbara demon från grafikkort släppta mellan 1997 och 2006.",
       "sourceId": "sweclockers",
       "sourceName": "SweClockers"
+    },
+    {
+      "title": "KTH-professorns tes: ”AI kan ta död på livslångt lärande”",
+      "url": "https://www.nyteknik.se/karriaer/kth-professorns-tes-ai-kan-ta-doed-pa-livslangt-laerande/4514103",
+      "published": "Sun, 29 Nov 2026 06:00:00 +0100",
+      "description": "Ai tar över allt fler uppgifter. Nu spår KTH-professorn en helt ny roll för ingenjörerna.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Agent Computer: Med rätt att installera Quake",
@@ -2638,12 +2988,28 @@
       "sourceName": "Tjock"
     },
     {
+      "title": "Dold sensor i munnen låter dig styra din AI i hemlighet",
+      "url": "https://www.nyteknik.se/tech/dold-sensor-i-munnen-later-dig-styra-din-ai-i-hemlighet/4517629",
+      "published": "Sat, 28 Nov 2026 12:15:00 +0100",
+      "description": "Vill du kunna prata och ge kommandon utan att faktiskt prata? Då är den nya Schweizutvecklade sensorn som placeras i munnen något för dig.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "Intel bekräftar Raptor Lake‑S Next",
       "url": "https://www.sweclockers.com/artikel/43481-intel-bekraftar-raptor-lake-s-next",
       "published": "Sat, 28 Nov 2026 09:00:00 +0100",
       "description": "Det ser mycket riktigt ut att bli en tredje generation av den gamla arkitekturen.",
       "sourceId": "sweclockers",
       "sourceName": "SweClockers"
+    },
+    {
+      "title": "”Volvos nya ultrahybrid XC60 har 20 mil på el – räcker det?”",
+      "url": "https://www.nyteknik.se/elbilar/provkoerning-volvo-xc60-t8-awd-long-range-20-mil-pa-el-men-raecker-det/4517202",
+      "published": "Sat, 28 Nov 2026 06:00:00 +0100",
+      "description": "Storsäljaren XC60 har uppdaterats. Volvo Cars har gett den ett jättebatteri. Men efter provkörningen, är det möjligen så att det finns en annan modell som lockar?",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Chefsposition ökar risken för otrohet",
@@ -2670,6 +3036,14 @@
       "sourceName": "SweClockers"
     },
     {
+      "title": "Försvarsmakten nobbar Starlink – satsar på svensk satellitteknik",
+      "url": "https://www.nyteknik.se/foersvar/foersvaret-testade-starlink-valde-svensk-satellitteknik/4517501",
+      "published": "Fri, 27 Nov 2026 13:15:26 +0100",
+      "description": "Svenska Försvarsmakten har använt Starlink, kan Ny Teknik berätta. Nu köps liknande tjänster in från ett svenskt satellitbolag.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "Vad gömmer sig i SweClockers Hårdvarukalender?",
       "url": "https://www.sweclockers.com/artikel/43391-vad-gommer-sig-i-sweclockers-hardvarukalender",
       "published": "Fri, 27 Nov 2026 12:00:00 +0100",
@@ -2686,12 +3060,28 @@
       "sourceName": "Tjock"
     },
     {
+      "title": "Här är energifrågorna som splittrar C-L+M+KD-regeringen",
+      "url": "https://www.nyteknik.se/samhaelle/haer-aer-energifragorna-som-splittrar-c-lmkd-regeringen/4517488",
+      "published": "Fri, 27 Nov 2026 11:11:18 +0100",
+      "description": "Den stora sprickan i en regering med C, L, M och KD går längs energilinjen.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "Vi granskar RAM-priserna under Black Week",
       "url": "https://www.sweclockers.com/artikel/43384-vi-granskar-ram-priserna-under-black-week",
       "published": "Fri, 27 Nov 2026 11:00:00 +0100",
       "description": "Butikerna sänker priserna på det mesta, men minnet går åt andra hållet. Vi har tagit tempen igen.",
       "sourceId": "sweclockers",
       "sourceName": "SweClockers"
+    },
+    {
+      "title": "Quiz: Fem ledtrådar, ett teknikbolag – vart är vi på väg?",
+      "url": "https://www.nyteknik.se/samhaelle/quiz-fem-ledtradar-ett-bolag-vilket-foeretag-aer-vi-pa-vaeg-till/4517283",
+      "published": "Fri, 27 Nov 2026 10:00:00 +0100",
+      "description": "Vart är vi på väg? Ja, den frågan känner du säkert igen. I veckans quiz ”Firmaresan” reser vi mot olika industri- och teknikbolag. Hur snabbt listar du ut vilket vi rullar mot? Testa nedan!",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Nvidia-uppdatering fixar SSD-bugg men ger svart skärm",
@@ -2710,12 +3100,28 @@
       "sourceName": "Tjock"
     },
     {
+      "title": "Danmark stängde av elen med flit – återställde med vindkraft",
+      "url": "https://www.nyteknik.se/energi/danmark-staengde-av-elen-med-flit-aterstaellde-med-vindkraft-en-vaerldsnyhet/4517142",
+      "published": "Fri, 27 Nov 2026 06:00:00 +0100",
+      "description": "Målet var att testa hur elnätet kan startas efter ett totalt strömavbrott. ”Jag skulle våga påstå att det är en världsnyhet.”",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "1Password hackat – namn och mejladresser på vift",
       "url": "https://www.sweclockers.com/artikel/43478-1password-hackat-namn-och-mejladresser-pa-vift",
       "published": "Fri, 27 Nov 2026 06:00:00 +0100",
       "description": "Sparade lösenord är säkra, men användare uppmanas att se upp för phishing.",
       "sourceId": "sweclockers",
       "sourceName": "SweClockers"
+    },
+    {
+      "title": "Volvo Cars testar humanoid robot från svenskt bolag",
+      "url": "https://www.nyteknik.se/fordon/volvo-cars-testar-humanoid-robot-fran-svenskt-bolag/4517334",
+      "published": "Thu, 26 Nov 2026 15:47:31 +0100",
+      "description": "Hexagons robot Aeon tränas i bilmontering hos Volvo Cars. Målet är att starta upp pilotverksamhet nästa år.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Redaktionens favoriter under svarta veckan",
@@ -2742,12 +3148,44 @@
       "sourceName": "SweClockers"
     },
     {
+      "title": "Svensken utmanar jättarna – med ny webbläsarmotor: ”Helt galet”",
+      "url": "https://www.nyteknik.se/tech/svensken-utmanar-jaettarna-med-ny-webblaesarmotor-helt-galet/4516893",
+      "published": "Thu, 26 Nov 2026 09:05:00 +0100",
+      "description": "Google Chromium och dess motor Blink har varit nummer ett på nätet länge. Nu släpps alternativet Ladybug – som utvecklats av en svensk.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "Penis amputerades i onödan",
       "url": "https://tjock.se/kroppen/penis-amputerades-i-onodan/500035/?utm_source=rss&utm_medium=feed",
       "published": "Thu, 26 Nov 2026 08:00:00 GMT",
       "description": "Patient fick fel diagnos 2023 fick en patient på Skaraborgs sjukhus i Skövde sin penis amputerad. Anledningen var att han hade fått diagnosen prostatacancer, och läkarna tog då bort både penisen och urinblåsan. Nu visar det sig dock att diagnosen var felaktig och att det i ställe",
       "sourceId": "tjock",
       "sourceName": "Tjock"
+    },
+    {
+      "title": "Space X får skicka upp en miljon satelliter – ska bygga datacenter i rymden",
+      "url": "https://www.nyteknik.se/rymden/space-x-far-skicka-upp-en-miljon-satelliter-ska-bygga-datacenter-i-rymden/4516998",
+      "published": "Thu, 26 Nov 2026 08:08:10 +0100",
+      "description": "Rymdbolaget SpaceX har kommit ett steg närmare att skjuta upp datacenter i rymden, rapporterar flera medier. Projektet har fått grönt ljus från USA:s kommunikationsmyndighet, FCC.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "Chefen för Volvos stora satsning: ”Kan bli flera batterikemier parallellt”",
+      "url": "https://www.nyteknik.se/fordon/chefen-foer-volvos-satsning-i-mariestad-kan-bli-flera-batterikemier-parallellt/4516286",
+      "published": "Thu, 26 Nov 2026 06:01:00 +0100",
+      "description": "Från början tänkte sig Volvo en batterifabrik med två stora ”skepp”. Men nu lutar det snarare åt fler.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "Trots Northvolts jättekollaps – gigadrömmen lever hos Volvo",
+      "url": "https://www.nyteknik.se/fordon/planen-ligger-fast-volvo-ska-tillverka-egna-lastbilsbatterier/4516194",
+      "published": "Thu, 26 Nov 2026 06:00:00 +0100",
+      "description": "Kan Volvo lyckas där Northvolt misslyckades? Planerna för Mariestad ligger fast – men viktiga teknikval är hemliga. ”Har ett väldigt stort intresse.”",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Nvidia stryper tillgången på grafikkort ytterligare",
@@ -2758,12 +3196,28 @@
       "sourceName": "SweClockers"
     },
     {
+      "title": "”Vi blev chockade” – här är upptäckten efter asteroidkrocken",
+      "url": "https://www.nyteknik.se/rymden/vi-blev-chockade-haer-aer-heras-upptaeckt-efter-asteroidkrocken/4516835",
+      "published": "Wed, 25 Nov 2026 18:30:00 +0100",
+      "description": "Den europeiska rymdorganisationens rymdsond Hera skickades ut för att undersöka en asteroidkollision från 2022 • Levererar överraskande resultat.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "Vi granskar SSD-priserna under Black Week",
       "url": "https://www.sweclockers.com/artikel/43469-vi-granskar-ssd-priserna-under-black-week",
       "published": "Wed, 25 Nov 2026 16:00:00 +0100",
       "description": "Efter RAM-minnet är det lagringens tur. Vi har kollat vad SSD och hårddiskar kostar under Black Week.",
       "sourceId": "sweclockers",
       "sourceName": "SweClockers"
+    },
+    {
+      "title": "Rymdpensionären Voyager 1 har tystnat – Nasa jagar felet",
+      "url": "https://www.nyteknik.se/rymden/rymdpensionaeren-voyager-1-har-tystnat-nasa-jagar-felet/4516850",
+      "published": "Wed, 25 Nov 2026 15:17:31 +0100",
+      "description": "Den har färdats genom det okända i snart 50 år. Men nu har Voyager 1 drabbats av nya ålderskrämpor i form av radioproblem.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "AMD-chef sätter överklocknings­rekord för grafikkort",
@@ -2774,6 +3228,22 @@
       "sourceName": "SweClockers"
     },
     {
+      "title": "Fortsatt tungt för krisbolaget Polestar",
+      "url": "https://www.nyteknik.se/elbilar/fortsatt-tungt-foer-krisbolaget-polestar/4516720",
+      "published": "Wed, 25 Nov 2026 13:20:53 +0100",
+      "description": "Elbilsbolaget Polestar redovisar en miljardförlust för tredje kvartalet. På varje såld bil går man 290 000 kronor back, rapporterar Dagens industri.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "Raset: Tillverkarnas prognos för sålda ellastbilar halverad – på två år",
+      "url": "https://www.nyteknik.se/fordon/raset-tillverkarnas-prognos-foer-salda-ellastbilar-halverad-pa-tva-ar/4516692",
+      "published": "Wed, 25 Nov 2026 13:09:07 +0100",
+      "description": "För två år sedan uppgav tillverkare att andelen ellastbilar blir 37 procent år 2030. Svaret på samma fråga idag innebär en halvering",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "Veckans fråga: Vilken pryl bortom datorn jagar du under Black Week?",
       "url": "https://www.sweclockers.com/artikel/43470-veckans-fraga-vilken-pryl-bortom-datorn-jagar-du-under-black-week",
       "published": "Wed, 25 Nov 2026 12:00:00 +0100",
@@ -2782,12 +3252,28 @@
       "sourceName": "SweClockers"
     },
     {
+      "title": "Här kör norska armén den svenska bandvagnen – utan förare",
+      "url": "https://www.nyteknik.se/foersvar/haer-koer-norska-armen-den-svenska-bandvagnen-utan-foerare/4516568",
+      "published": "Wed, 25 Nov 2026 11:19:47 +0100",
+      "description": "Några av norska arméns gamla trotjänare har byggts om till förarlösa fordon.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "Artisterna som lirar på Musikhjälpen",
       "url": "https://tjock.se/sinnet/artisterna-som-lirar-pa-musikhjalpen/499988/?utm_source=rss&utm_medium=feed",
       "published": "Wed, 25 Nov 2026 10:00:00 GMT",
       "description": "Cherokee!!! Nu på måndag den 30 november drar årets upplaga av Musikhjälpen igång igen. Nu får vi reda på vilka artister som ska lira under tillställningen och det handlar om Lars Winnerbäck, Bolaget, Miss Li, Markus Krunegård, Oskar Linnros, Felicia, Europe, Keisha och Titiyo. A",
       "sourceId": "tjock",
       "sourceName": "Tjock"
+    },
+    {
+      "title": "”Solceller på tak och marker kan tas i drift inom månader, inte decennier”",
+      "url": "https://www.nyteknik.se/debatt/solceller-pa-tak-och-marker-kan-tas-i-drift-inom-manader-inte-decennier/4516527",
+      "published": "Wed, 25 Nov 2026 10:00:00 +0100",
+      "description": "DEBATT. Solkraften växer snabbt i världen – men i Sverige har utbyggnaden stannat av. Tre politiska reformer kan få fart på den svenska solkraften, skriver Niclas Malmberg, organisationen 100% förnybart.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "URTI: Vi har ray-tracing hemma, med ny ReShade-addon",
@@ -2804,6 +3290,22 @@
       "description": "Nu ställs flera föreställningar in TV-profilen Tareq Taylor och sångaren Andreas Aleman har tillsammans kokat ihop julshowen En innerlig jul. Totalt skulle tolv konserter genomföras men premiären i Göteborg blev kanske inte som man hade hoppats. Göteborgs-Postens recensent totals",
       "sourceId": "tjock",
       "sourceName": "Tjock"
+    },
+    {
+      "title": "Planering på fredagen räddar din söndag – så minskar du helgjobbandet",
+      "url": "https://www.nyteknik.se/karriaer/planering-pa-fredagen-raeddar-din-soendag-sa-minskar-du-helgjobbandet/4515329",
+      "published": "Wed, 25 Nov 2026 09:30:00 +0100",
+      "description": "Är ditt söndagsarbete 20 minuter av förberedelser eller timmar av kontrollbehov?",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "Bilindustrin skrotade dem – här är geniala finesserna jag saknar",
+      "url": "https://www.nyteknik.se/elbilar/lista-bilindustrin-skrotade-dem-haer-aer-geniala-finesserna-jag-saknar/4514902",
+      "published": "Wed, 25 Nov 2026 06:00:00 +0100",
+      "description": "Felix Björklund: Bilarnas skärmar blir större. Men vad hände med de enkla lösningarna som faktiskt hjälpte?",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Första nya webbläsar­motorn på många år",
@@ -2838,12 +3340,28 @@
       "sourceName": "Tjock"
     },
     {
+      "title": "Framtidens ingenjörer måste kunna genomskåda AI:s hallucinationer",
+      "url": "https://www.nyteknik.se/karriaer/framtidens-ingenjoerer-maste-kunna-genomskada-ais-hallucinationer/4511895",
+      "published": "Tue, 24 Nov 2026 14:17:28 +0100",
+      "description": "AI nämndes inte i KTH:s rapport 2021. Nu präglar tekniken synen på framtidens ingenjörer.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "Chamonix kanske inför besökskvoter",
       "url": "https://tjock.se/passet/chamonix-kanske-infor-besokskvoter/499940/?utm_source=rss&utm_medium=feed",
       "published": "Tue, 24 Nov 2026 12:00:00 GMT",
       "description": "Vill begränsa massturismen Vi har tidigare bland annat skrivit att Venedig börjat ta avgift för dagsturister då de tycker att det är för mycket turister i stan. Nu sägs det att Chamonix funderar på att göra något liknande för att begränsa massturismen. Sedan 2020 har antalet besö",
       "sourceId": "tjock",
       "sourceName": "Tjock"
+    },
+    {
+      "title": "Smarta tekniken kan förvandla småbilen till ett riktigt draglok",
+      "url": "https://www.nyteknik.se/elbilar/smarta-tekniken-kan-foervandla-smabilen-till-ett-riktigt-draglok/4515963",
+      "published": "Tue, 24 Nov 2026 12:12:00 +0100",
+      "description": "En minibil som klarar husvagnar och båttrailers. Stellantis har fått patent på en lösning som förvandlar vilken småbil som helst till att klara av tunga dragjobb.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Stockholm halvmaraton sålde slut på rekordtid",
@@ -2870,6 +3388,30 @@
       "sourceName": "Tjock"
     },
     {
+      "title": "Rotorblad slets sönder på vindkraftverk – bärgades av polisbåt",
+      "url": "https://www.nyteknik.se/energi/rotorblad-slets-soender-pa-vestas-vindkraftverk-baergades-av-polisbat/4515901",
+      "published": "Tue, 24 Nov 2026 10:15:00 +0100",
+      "description": "I somras slets en del av ett rotorblad av från ett vindkraftverk i havet utanför Tyskland. Olyckan bidrog till ett försämrat kvartalsresultat för vindkraftsjätten Vestas.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "”Säg ja till fler ai-datacenter i Sverige – om de samspelar med elnätet”",
+      "url": "https://www.nyteknik.se/debatt/saeg-ja-till-fler-ai-datacenter-i-sverige-om-de-samspelar-med-elnaetet/4515847",
+      "published": "Tue, 24 Nov 2026 10:00:00 +0100",
+      "description": "Svenska kraftnät bör ta fram en plan för hur stora elanvändare, som datacenter, kan bidra till att använda elnätet mer effektivt, skriver Ashkan Kasbi, Cubenergy.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "De vill stoppa koltransporterna – med plasma vid vattenverket",
+      "url": "https://www.nyteknik.se/innovation/ny-svensk-plasmateknik-ska-goera-pfas-reningen-energisnal/4513346",
+      "published": "Tue, 24 Nov 2026 06:00:00 +0100",
+      "description": "Varje månad skickar Uppsala Vatten 40 kubikmeter mättat kol 100 mil till Tyskland. Nu vill ett svenskt företag ändra på det – med plasma.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "Vibe-kodad shooter ryms på en diskett",
       "url": "https://www.sweclockers.com/artikel/43460-vibe-kodad-shooter-ryms-pa-en-diskett",
       "published": "Tue, 24 Nov 2026 06:00:00 +0100",
@@ -2878,20 +3420,20 @@
       "sourceName": "SweClockers"
     },
     {
-      "title": "POST S01E45: Vad vi har slutat med i datorväg, och varför",
-      "url": "https://www.sweclockers.com/artikel/43462-post-s01e45-vad-vi-har-slutat-med-i-datorvag-och-varfor",
-      "published": "Mon, 23 Nov 2026 19:00:00 +0100",
-      "description": "André och Fredrik går igenom gamla vanor, nya tider och oväntade comebacker.",
-      "sourceId": "sweclockers",
-      "sourceName": "SweClockers"
+      "title": "Omstarten för svensk e-metanol behöver 10 miljarder kronor",
+      "url": "https://www.nyteknik.se/energi/omstart-foer-svensk-e-metanol-behoever-10-miljarder-finns-pengar-och-intresse/4515935",
+      "published": "Mon, 23 Nov 2026 18:25:06 +0100",
+      "description": "Thyssenkrupp går in i två fabriksprojekt men avslöjar inte storleken på investeringen • Berg-och dalbana för nordisk elektrometanol.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
-      "title": "Jensen Huang åter vd på Nvidia",
-      "url": "https://www.sweclockers.com/artikel/43461-jensen-huang-ater-vd-pa-nvidia",
-      "published": "Mon, 23 Nov 2026 15:35:15 +0100",
-      "description": "Styrelsen röstade enhälligt att återanställa den nyligen sparkade vd:n.",
-      "sourceId": "sweclockers",
-      "sourceName": "SweClockers"
+      "title": "Danmark ger miljonstöd till elbilar och värmepumpar – gaspannorna ska ut",
+      "url": "https://www.nyteknik.se/energi/danmark-ger-miljonstoed-till-elbilar-och-vaermepumpar-gaspannorna-ska-ut/4515784",
+      "published": "Mon, 23 Nov 2026 15:10:00 +0100",
+      "description": "Nytt stöd ska få bort gaspannorna. Danmark vill få fler att välja elbil och värmepump.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "David Cross till Stockholm i vår",
@@ -2902,6 +3444,46 @@
       "sourceName": "Tjock"
     },
     {
+      "title": "Jensen Huang efter återkomsten till Nvidia: ”Ny industriell revolution”",
+      "url": "https://www.nyteknik.se/tech/jensen-huang-efter-aterkomsten-till-nvidia-ny-industriell-revolution/4515891",
+      "published": "Mon, 23 Nov 2026 15:06:41 +0100",
+      "description": "Först en spektakulär sorti, sedan en lika överraskande återkomst. Jensen Huang är tillbaka som vd för Nvidia. Detta efter en hjälpande hand från president Donald Trump.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "Uppgifter: Ryssland kan placera kärnvapen i rymden redan i år",
+      "url": "https://www.nyteknik.se/rymden/uppgifter-ryssland-kan-placera-kaernvapen-i-rymden-i-ar/4515835",
+      "published": "Mon, 23 Nov 2026 13:58:59 +0100",
+      "description": "Flera tyska medier har under måndagen rapporterat om uppgifter som tyder på att Ryssland planerar att skicka upp kärnvapen till rymden inom kort.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "Elektrisk kam mot håravfall gav nästan hundraprocentigt resultat",
+      "url": "https://www.nyteknik.se/innovation/elektrisk-kam-mot-haravfall-gav-naestan-hundraprocentigt-resultat/4515593",
+      "published": "Mon, 23 Nov 2026 13:18:59 +0100",
+      "description": "En kam som fungerar som en kulspetspenna? En ny studie väcker hopp om en enklare behandling mot håravfall.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "Efter konkursen: Tyska industrijätten går in i två svenska e-bränslefabriker",
+      "url": "https://www.nyteknik.se/energi/efter-konkursen-tyska-industrijaetten-gar-in-i-tva-svenska-e-braenslefabriker/4515690",
+      "published": "Mon, 23 Nov 2026 10:12:00 +0100",
+      "description": "Liquid Wind-grundaren köpte konkursboet – och inleder samarbete med Thyssenkrupp för två fabriker i Örnsköldsvik och Umeå.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "Efter bakslagen: Östersund närmare unik e-metanolfabrik",
+      "url": "https://www.nyteknik.se/energi/efter-bakslagen-oestersund-ett-steg-naermare-vaerldsunik-e-metanolfabrik/4515429",
+      "published": "Mon, 23 Nov 2026 06:00:00 +0100",
+      "description": "Efter Liquid Winds konkurs går Uniper vidare med en enorm e-metanolfabrik: ”Nätkapacitet på 175 megawatt hittar man inte var som helst.”",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "En tidsresa med Winnerbäck",
       "url": "https://tjock.se/sinnet/en-tidsresa-med-winnerback/499840/?utm_source=rss&utm_medium=feed",
       "published": "Sun, 22 Nov 2026 12:40:00 GMT",
@@ -2910,12 +3492,36 @@
       "sourceName": "Tjock"
     },
     {
+      "title": "Här är 16-åringen som ska göra AI-styrda precisionsvapen billigare",
+      "url": "https://www.nyteknik.se/foersvar/haer-aer-16-aringen-som-ska-goera-ai-styrda-precisionsvapen-billigare/4515454",
+      "published": "Sun, 22 Nov 2026 12:01:00 +0100",
+      "description": "Henrijs Dandzbergs vill utveckla billiga, massproducerade robotar med ai-styrning. Nu har 16-åringens försvarsbolag fått stöd av acceleratorjätten Y Combinator.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
       "title": "Parmesanchips får inte heta parmesanchips",
       "url": "https://tjock.se/strupen/parmesanchips-far-inte-heta-parmesanchips/499849/?utm_source=rss&utm_medium=feed",
       "published": "Sun, 22 Nov 2026 08:00:00 GMT",
       "description": "Gårdschips tvingas döpa om smaken Chipsproducenten Gårdschips tvingas nu döpa om en av sina chipssmaker efter en två år lång rättslig process. Namnet parmesanchips får nämligen inte längre användas på grund av EU:s regler för ursprungsskyddade livsmedel, där italienska ostproduce",
       "sourceId": "tjock",
       "sourceName": "Tjock"
+    },
+    {
+      "title": "Fick kollegan äran för din idé? Så tar du tillbaka den",
+      "url": "https://www.nyteknik.se/karriaer/fick-kollegan-aeran-foer-din-ide-sa-tar-du-tillbaka-kontrollen/4515166",
+      "published": "Sun, 22 Nov 2026 06:00:00 +0100",
+      "description": "Får andra beröm för dina förslag? Små förändringar i hur du presenterar idéer kan göra stor skillnad på mötet. Här är professorns fyra råd.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "Sportbil för familjen? Så bra är eldrivna Porsche Cayenne",
+      "url": "https://www.nyteknik.se/elbilar/provkoerning-porsche-cayenne-turbo-det-tar-emot-att-skiljas-fran-bilen/4515104",
+      "published": "Sat, 21 Nov 2026 06:00:00 +0100",
+      "description": "En stereo för 52 000 kronor, plats för hela familjen och acceleration som får solglasögonen att flyga. Ny Teknik testar Porsche Cayenne Turbo.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     },
     {
       "title": "Haribo har inte ensamrätt på gummibjörnar",
@@ -2950,12 +3556,108 @@
       "sourceName": "Tjock"
     },
     {
-      "title": "Ey'Bros fjärde vinterkollektion",
-      "url": "https://tjock.se/garderoben/eybros-fjarde-vinterkollektion/499759/?utm_source=rss&utm_medium=feed",
-      "published": "Fri, 20 Nov 2026 12:00:00 GMT",
-      "description": "Frontas av medarbetarna Som vi har väntat. Nu släpper Ey'Bro sin fjärde limiterade vinterkollektion och den består i år av en pilejacka, en sweatshirt, en värmande bucket hat och ett par skidstrumpor. Allt säljs i en begränsad upplaga på länken nedan så skynda fynda om du gillar ",
-      "sourceId": "tjock",
-      "sourceName": "Tjock"
+      "title": "Mercedes utmanar Teslas hajpade ”självkörning” – då lanseras funktionen",
+      "url": "https://www.nyteknik.se/elbilar/mercedes-utmanar-teslas-hajpade-sjaelvkoerning-lanseras-2027/4514007",
+      "published": "Tue, 17 Nov 2026 10:57:12 +0100",
+      "description": "Först handsfree på motorvägen och sedan ”självkörande” i stadstrafik. Mercedes växlar upp och satsar på teknik där bilen tar över körningen.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "Billiga dosan blev lösningen – så styr han värmepumpen",
+      "url": "https://www.nyteknik.se/energi/han-taenkte-koepa-hembatteri-styr-nu-vaermepumpen-med-ir-dosa-foer-221-kr/4510700",
+      "published": "Thu, 05 Nov 2026 06:00:00 +0100",
+      "description": "Han valde bort dyrt hembatteri • En dosa för 221 kronor sänker nu elförbrukningen med 30 procent • ”En ren plånboksfråga – kul att lägga pengar på annat än el.”",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "Journalistpris till Ny Teknik: Satsningen Ny Teknik Y får Tidskriftspriset 2026",
+      "url": "https://www.nyteknik.se/nytt-fran-ny-teknik/journalistpris-till-ny-teknik-satsningen-ny-teknik-y-far-tidskriftspriset-2026/4506386",
+      "published": "Thu, 22 Oct 2026 12:12:57 +0200",
+      "description": "”Nyskapande” slog juryn fast och gav Tidskriftspriset 2026 i kategorin video till Ny Teknik.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "”Tidigare kärnkraftschef ska granska kärnkraften – det är anmärkningsvärt”",
+      "url": "https://www.nyteknik.se/debatt/tidigare-kaernkraftschef-ska-granska-kaernkraften-det-aer-anmaerkningsvaert/4506180",
+      "published": "Thu, 22 Oct 2026 10:00:00 +0200",
+      "description": "DEBATT. Strålsäkerhetsmyndigheten måste vara stark och självständig i förhållande till kärnkraftsbranschen. När regeringen nu har valt en ny generaldirektör som kommer från chefsposter inom Vattenfall bryter man mot en lång tradition i Sverige, skriver Arne Kaijser.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "”Vi byggde fibernätet själva på 90-talet – vi bör göra samma sak med ai”",
+      "url": "https://www.nyteknik.se/debatt/vi-byggde-fibernaetet-sjaelva-pa-90-talet-vi-boer-goera-samma-sak-med-ai/4505892",
+      "published": "Wed, 21 Oct 2026 10:00:00 +0200",
+      "description": "DEBATT. Stockholm byggde fibernätet själv och lade en grund för techundret i staden. Nu kan svenska staten göra samma sak med datacenter och ai, skriver Jonas Törnblom och Pär Isaksson.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "Replik: ”Öppen programvara först måste gälla även ai-modeller”",
+      "url": "https://www.nyteknik.se/debatt/replik-oeppen-programvara-foerst-maste-gaella-aeven-ai-modeller/4505563",
+      "published": "Tue, 20 Oct 2026 10:00:00 +0200",
+      "description": "REPLIK. Öppen programvara först är rätt, och principen måste även omfatta ai-modellerna. Men varken öppen kod eller snabbare ai-verktyg hjälper den som inte förstår verksamheten eller kan förvalta det som byggs, skriver Peter Karlsson och Göran Larsson, Learning Well East.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "”Nästa generations ingenjörer hänger på Ny Teknik Y”",
+      "url": "https://www.nyteknik.se/nytt-fran-ny-teknik/naesta-generations-ingenjoerer-haenger-pa-ny-teknik-y/4503266",
+      "published": "Mon, 12 Oct 2026 11:44:24 +0200",
+      "description": "Ny Tekniks videoreporter Theo Pokorny har fått hundratusentals tonåringar att stanna upp i scrollandet och fundera över hur världen egentligen är beskaffad, skriver Thomas Petersshon, chefredaktör.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "”Modernisera lagarna – frigör potentialen i elbilsbatterierna”",
+      "url": "https://www.nyteknik.se/debatt/modernisera-lagarna-frigoer-potentialen-i-elbilsbatterierna/4501881",
+      "published": "Wed, 07 Oct 2026 10:06:34 +0200",
+      "description": "DEBATT. Elbilars batterier har en potential att revolutionera energimarknaden och göra den mer robust och flexibel. Men, då måste lagstiftningen hänga med i utvecklingen. I dag hindrar den nyttjandet av batteriet och försvårar för de som vill stötta elnätet, skriver forskare och ",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "Från Tesla till BYD – Ny Tekniks provkörningar samlat",
+      "url": "https://www.nyteknik.se/elbilar/baesta-elbilarna-2026-ny-teknik-provkoer-de-senaste-modellerna/4383627",
+      "published": "Tue, 06 Oct 2026 13:00:00 +0200",
+      "description": "Ny Teknik provkör och testar återkommande nya elbilar. Här hittar du våra provkörningar och tester av nya modeller.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "”De har kommit längre än några andra i att skapa helt konstgjort liv”",
+      "url": "https://www.nyteknik.se/kroenikor/de-har-kommit-laengre-aen-nagra-andra-i-att-skapa-helt-konstgjort-liv/4494281",
+      "published": "Fri, 11 Sep 2026 12:00:00 +0200",
+      "description": "Om man tänker att en levande cell, även en bakterie, är en Jas 39 Gripen så är forskarna inte ens framme vid bröderna Wrights första lyckade provflygning. Men de har kommit längre än några andra, skriver Torill Kornfeldt.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "Begagnade elbilar från 100 000 kr – här är fynden och fällorna",
+      "url": "https://www.nyteknik.se/elbilar/guide-begagnade-elbilar-foer-250-000-kr-haer-aer-modellerna-att-halla-koll-pa/4472590",
+      "published": "Fri, 12 Jun 2026 06:00:00 +0200",
+      "description": "Guide: Sju elbilar under 250 000 kr • Från Tesla till Citroën • Så undviker du fallgroparna.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "Havets hemliga jätte lämnade ett minimalt spår efter sig",
+      "url": "https://www.nyteknik.se/kroenikor/havets-hemliga-jaette-laemnade-ett-minimalt-spar-efter-sig/4470672",
+      "published": "Sun, 07 Jun 2026 11:11:00 +0200",
+      "description": "Med en ny metod har japanska forskare hittat fossil som kan vara spår efter historiens största ryggradslösa djur, skriver Torill Kornfeldt.",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
+    },
+    {
+      "title": "Ett gyllene ägg låg gömt inne i gilamonstrets gift",
+      "url": "https://www.nyteknik.se/kroenikor/ett-gyllene-aegg-lag-goemt-inne-i-gilamonstrets-gift/4453953",
+      "published": "Sun, 12 Apr 2026 11:00:00 +0200",
+      "description": "Grundforskning om ödlegiftet banade väg för vågen av läkemedel mot övervikt. Finns det fler dolda skatter – och riskerar vi att gå miste om dem?",
+      "sourceId": "nyteknik",
+      "sourceName": "Ny Teknik"
     }
   ],
   "errors": []

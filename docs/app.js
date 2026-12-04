@@ -1,13 +1,3 @@
-const FALLBACK_SOURCES = [
-  { id: "di", name: "Dagens industri", home: "https://www.di.se", feedUrl: "https://www.di.se/rss" },
-  { id: "feber", name: "Feber", home: "https://feber.se", feedUrl: "https://feber.se/rss/" },
-  { id: "omni", name: "Omni", home: "https://omni.se", feedUrl: "https://omni.se/rss.xml" },
-  { id: "svt", name: "SVT Nyheter", home: "https://www.svt.se/nyheter", feedUrl: "https://www.svt.se/nyheter/rss.xml" },
-  { id: "sweclockers", name: "SweClockers", home: "https://www.sweclockers.com", feedUrl: "https://www.sweclockers.com/feeds/nyheter" },
-  { id: "sydsvenskan", name: "Sydsvenskan", home: "https://www.sydsvenskan.se", feedUrl: "https://www.sydsvenskan.se/rss.xml" },
-  { id: "tjock", name: "Tjock", home: "https://tjock.se/", feedUrl: "https://tjock.se/rss/" },
-];
-
 const sourceNav = document.querySelector("#source-nav");
 const articleList = document.querySelector("#article-list");
 const searchInput = document.querySelector("#search-input");
@@ -17,11 +7,11 @@ const emptyState = document.querySelector("#empty-state");
 const refreshButton = document.querySelector("#refresh-button");
 const loadMoreWrap = document.querySelector("#load-more-wrap");
 const loadMoreButton = document.querySelector("#load-more-button");
-let sources = FALLBACK_SOURCES;
+let sources = [];
 let articles = [];
 let feedUpdatedAt = "";
 let lastUpdatedAt = null;
-const selectedSources = new Set(FALLBACK_SOURCES.map((source) => source.id));
+const selectedSources = new Set();
 const MAX_ARTICLES_PER_SOURCE = 100;
 const INITIAL_VISIBLE_ARTICLES = 100;
 const ARTICLES_PER_PAGE = 100;
@@ -141,10 +131,7 @@ function applyFeedPayload(payload) {
   }
   if (Array.isArray(payload.sources) && payload.sources.length) {
     const previousIds = new Set(sources.map((source) => source.id));
-    sources = payload.sources.map((source) => ({
-      ...FALLBACK_SOURCES.find((fallback) => fallback.id === source.id),
-      ...source,
-    })).sort((first, second) => first.name.localeCompare(second.name, "sv"));
+    sources = [...payload.sources].sort((first, second) => first.name.localeCompare(second.name, "sv"));
     sources.forEach((source) => {
       if (!previousIds.has(source.id)) selectedSources.add(source.id);
     });
@@ -332,8 +319,8 @@ function loadLocalLiveCache() {
     if (cached?.articles?.length) {
       const cleanedArticles = mergeArticleArchive(articles, cached.articles);
       const cleanedCache = { ...cached, articles: cleanedArticles };
-      applyFeedPayload({ ...cleanedCache, sources });
-      localStorage.setItem(LIVE_CACHE_KEY, JSON.stringify({ ...cleanedCache, articles }));
+      applyFeedPayload({ ...cleanedCache, sources: sources.length ? sources : cached.sources });
+      localStorage.setItem(LIVE_CACHE_KEY, JSON.stringify({ ...cleanedCache, sources, articles }));
     }
   } catch {
     localStorage.removeItem(LIVE_CACHE_KEY);

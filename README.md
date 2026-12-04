@@ -18,4 +18,10 @@ GitHub Actions används inte. GitHub Pages publicerar direkt från `main/docs`; 
 
 ## Lägg till en källa
 
-Lägg till källan i `sources.json` och `FALLBACK_SOURCES` i `docs/app.js` med ett unikt id, namn, webbplats och RSS-adress. Lägg också till källan i `sources`-listan i `docs/feeds.json`. Håll alla tre listorna sorterade alfabetiskt efter källans namn; appen sorterar också inkommande källistor automatiskt.
+Lägg till källan i `sources.json` med ett unikt id, namn, webbplats och RSS-adress, sorterad alfabetiskt efter namn. Kör sedan:
+
+```sh
+python3 scripts/fetch_feeds.py
+```
+
+Skriptet hämtar alla flöden och skriver `docs/feeds.json`, som är appens enda källa till källistan. Committa båda filerna.
